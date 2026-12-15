@@ -1,0 +1,80 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+    <!--
+      A SECOND mod, deliberately not a second assembly inside Cs1crpTestCity.
+
+      WHY A SEPARATE PROJECT
+      The test-city mod owns geometry mutation behind single-use arm files
+      (`tools/testcity/mod/Mod.cs` Control class). This lane only READS prefab
+      state and never writes to a city, so it must not share an assembly with a
+      class that can build track: one `IsArmed()` gate is easier to keep honest
+      than a gate that also has to distinguish "this call came from the reader".
+
+      AssemblyName decides the deploy folder the game scans. It must be unique:
+      two mods sharing a folder name (Windows is case-insensitive) overwrite each
+      other and only one of them ever loads.
+    -->
+    <PropertyGroup>
+        <Configurations>Debug;Release</Configurations>
+        <AssemblyName>Cs1crpPrefabState</AssemblyName>
+        <RootNamespace>Cs1crpPrefabState</RootNamespace>
+    </PropertyGroup>
+
+    <!--Imports must be after PropertyGroup block-->
+    <Import Project="$([System.Environment]::GetEnvironmentVariable('CSII_TOOLPATH', 'EnvironmentVariableTarget.User'))\Mod.props"/>
+    <Import Project="$([System.Environment]::GetEnvironmentVariable('CSII_TOOLPATH', 'EnvironmentVariableTarget.User'))\Mod.targets"/>
+
+    <ItemGroup>
+        <Reference Include="Game">
+            <Private>false</Private>
+        </Reference>
+        <!-- Colossal.TestFramework is a SHIPPED game assembly (verified present in
+             Cities2_Data/Managed/). Referencing it is what makes this a real
+             ITestStep scenario rather than a hand-rolled harness. -->
+        <Reference Include="Colossal.TestFramework">
+            <Private>false</Private>
+        </Reference>
+        <Reference Include="Colossal.Core">
+            <Private>false</Private>
+        </Reference>
+        <Reference Include="Colossal.Mathematics">
+            <Private>false</Private>
+        </Reference>
+        <Reference Include="Colossal.Logging">
+            <Private>false</Private>
+        </Reference>
+        <Reference Include="Colossal.IO.AssetDatabase">
+            <Private>false</Private>
+        </Reference>
+        <Reference Include="UnityEngine.CoreModule">
+            <Private>false</Private>
+        </Reference>
+        <Reference Include="Unity.Entities">
+            <Private>false</Private>
+        </Reference>
+        <Reference Include="Unity.Collections">
+            <Private>false</Private>
+        </Reference>
+        <Reference Include="Unity.Mathematics">
+            <Private>false</Private>
+        </Reference>
+    </ItemGroup>
+
+    <ItemGroup>
+        <Reference Update="System">
+            <Private>false</Private>
+        </Reference>
+        <Reference Update="System.Core">
+            <Private>false</Private>
+        </Reference>
+        <Reference Update="System.Data">
+            <Private>false</Private>
+        </Reference>
+    </ItemGroup>
+
+    <ItemGroup>
+        <None Include="$(ModPropsFile)" Link="Properties\Mod.props"/>
+        <None Include="$(ModTargetsFile)" Link="Properties\Mod.targets"/>
+    </ItemGroup>
+
+</Project>

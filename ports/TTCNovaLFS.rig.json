@@ -1,0 +1,87 @@
+{
+  "_why": "TTC Nova LFS60 = one 18.6 m articulated bus in CS2 as one rigid CarPrefab. The two CS1 halves are joined at the bellows; the join offset is DERIVED from the rib planes (front boot ribs z=-5.269,-5.013,-4.785,-4.597,-4.456,-4.369; trailer sleeve ribs +3.566,+3.822,+4.050,+4.238,+4.379,+4.466), which map onto each other within 1 mm at trailer offset_z=-8.835 m. Union length is then 18.5999 m, which is what a Nova LFS Artic actually measures. The bellows does NOT articulate: CS2 has no articulated bus archetype (docs/PORT-ARCHETYPES.md) and a CarTrailerPrefab is a towbar tow, a different mechanism. Derive LOD1 from this joined mesh with vehicle_lod.py rather than joining the shifted CS1 LOD meshes.",
+  "prefix": "TTCNovaLFS",
+  "shift": 4.0306,
+  "tyres": [
+    {
+      "name": "TireFront_R",
+      "x": 1.12969,
+      "y": 0.48281,
+      "z": 2.44209,
+      "r": 0.48381,
+      "steer": true
+    },
+    {
+      "name": "TireFront_L",
+      "x": -1.12969,
+      "y": 0.48281,
+      "z": 2.46125,
+      "r": 0.48381,
+      "steer": true
+    },
+    {
+      "name": "TireMid_R",
+      "x": 1.00469,
+      "y": 0.48281,
+      "z": -3.66461,
+      "r": 0.48381,
+      "steer": false
+    },
+    {
+      "name": "TireMid_L",
+      "x": -1.00469,
+      "y": 0.48281,
+      "z": -3.66605,
+      "r": 0.48381,
+      "steer": false
+    },
+    {
+      "name": "TireRear_R",
+      "x": 1.00469,
+      "y": 0.48281,
+      "z": -10.12899,
+      "r": 0.48381,
+      "steer": false,
+      "part": "trailer",
+      "note": "z is the JOINED-frame value: local CS1 -1.29399 plus the -8.835 join offset"
+    },
+    {
+      "name": "TireRear_L",
+      "x": -1.00469,
+      "y": 0.48281,
+      "z": -10.13044,
+      "r": 0.48381,
+      "steer": false,
+      "part": "trailer",
+      "note": "z is the JOINED-frame value: local CS1 -1.29544 plus the -8.835 join offset"
+    }
+  ],
+  "lods": [
+    {
+      "out": "ProjectFiles/TTCNovaLFS/TTCNovaLFS.fbx",
+      "name": "TTCNovaLFS",
+      "parts": [
+        {
+          "in": "out/recon/TTCNovaLFS60/meshes/Group_003.obj",
+          "offset_z": 0,
+          "quadrant": [
+            0,
+            1
+          ]
+        },
+        {
+          "in": "out/recon/TTCNovaLFS60/meshes/Group_019TTCNovaLFS60TTCNovaLFS60.obj",
+          "offset_z": -8.835,
+          "quadrant": [
+            1,
+            1
+          ]
+        }
+      ]
+    }
+  ],
+  "lod1": {
+    "tool": "tools/blender/vehicle_lod.py",
+    "ratio": 0.6
+  }
+}

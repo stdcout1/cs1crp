@@ -1,0 +1,241 @@
+{
+  "saveGuid": "c51c00000000000000000000000000a1",
+  "states": [
+    "parked-yaw-minus90",
+    "parked-yaw-plus90"
+  ],
+  "appearance": "not-judged",
+  "batches": [
+    {
+      "batch": "cold512",
+      "planSha256": "f13e59a24191fe8240e6e0fc4c935112f5ab9ab89950c3cc36dd3936fd45fd97",
+      "manifestSha256": "f536034093c9199d72a9f9b5aae481ebad9f36de5a573331721c1235831d0135",
+      "pid": 24696,
+      "preset": "default-512",
+      "subjects": [
+        {
+          "prefab": "GOMP36PHCoach",
+          "entity": [
+            272562,
+            5
+          ],
+          "positive": "01/positive/1724a14b32474e54a6693961350f0efc",
+          "negative": "01/negative/7c57f62a6f0f4e328cd76d814715f8cc",
+          "receiptSha256": "77a0d167c59a7166b259ecf0ab5acb6b571d12b499e1c28c9255651f36134af4",
+          "negativeReceiptSha256": "1b1ff011f2c13d66a8c78c9079b9c066c7d7d6ca2e344b7652266c5407eb9b1d",
+          "captureMs": 2006,
+          "maskPixels": [
+            7500,
+            7500
+          ],
+          "status": "verified-silhouette"
+        }
+      ]
+    },
+    {
+      "batch": "cold-detail",
+      "planSha256": "4dd42a881ebf9973172e055bc84084ba3c0a697387575811d094456ec56812d9",
+      "manifestSha256": "bc3586e256974b9aa2765a66c799a7feaab34f122358216cd31b47b4dcea54d2",
+      "pid": 24696,
+      "preset": "detail-2048",
+      "subjects": [
+        {
+          "prefab": "GOMP36PH",
+          "entity": [
+            272949,
+            17
+          ],
+          "positive": "01/positive/5a3a5ad5a86346b58414b5a7b626ee50",
+          "negative": "01/negative/ac21c096d7424378b44c0fa3d9bc3365",
+          "receiptSha256": "6c0039c89143aca4c04eccdb7fc77b5efaefc9a4f4c0de05ed95aa9865425032",
+          "negativeReceiptSha256": "02ec1dea293ce627cf2bb1ee60464b31f5875194892f7532a7b502b4d7c43aa2",
+          "captureMs": 3262,
+          "maskPixels": [
+            131026,
+            130615
+          ],
+          "status": "review-required"
+        },
+        {
+          "prefab": "GOMP36PHCoach",
+          "entity": [
+            272234,
+            13
+          ],
+          "positive": "02/positive/71213aa2843549a39efc68831510c216",
+          "negative": "02/negative/b3855f4315e34377ae23965db888d970",
+          "receiptSha256": "0ccc4c98e39ec0a2b69a022bb1b1db541fcb2296975b30a51021d9a194d6e56f",
+          "negativeReceiptSha256": "fd237dd1ad082473653cd9d844743d05f5238b3bd4401dc3a1ec0613b7a98a6b",
+          "captureMs": 3339,
+          "maskPixels": [
+            119238,
+            119704
+          ],
+          "status": "review-required"
+        },
+        {
+          "prefab": "GOMP36PHCab",
+          "entity": [
+            273024,
+            7
+          ],
+          "positive": "03/positive/8f516e6d91ea4269a7b32f2a7cd15e3f",
+          "negative": "03/negative/83113919f78f4aa191b18df9c9b055ce",
+          "receiptSha256": "a20c5b7b9fce4a0487d832fddc6d8c40b6f7b4d61ff57211b642f5d183a08702",
+          "negativeReceiptSha256": "7c4169345519bed9283bc7bd226eb548a9262af2b1197065d68a18a8350e4d56",
+          "captureMs": 3335,
+          "maskPixels": [
+            119239,
+            119704
+          ],
+          "status": "review-required"
+        },
+        {
+          "prefab": "GOMP36PHBikeCoach",
+          "entity": [
+            67262,
+            7
+          ],
+          "positive": "04/positive/56615c30ae624295abfc29bff768e4dd",
+          "negative": "04/negative/f249a193c5ad4e5db8516ed85e159007",
+          "receiptSha256": "bf6b76da53224abfeaba7ea30a75b8bdc4465a4f33e2a9d9fca531ac6be5c84b",
+          "negativeReceiptSha256": "af6961fcc2f72a98e80814763f9de96f12e823003d2774f6d0fc05d6a09c9d8b",
+          "captureMs": 3381,
+          "maskPixels": [
+            119238,
+            119704
+          ],
+          "status": "review-required"
+        },
+        {
+          "prefab": "GOMCID4505",
+          "entity": [
+            272522,
+            3
+          ],
+          "positive": "05/positive/7a8447c407d64fad88860aa19d111b6b",
+          "negative": "05/negative/5d4ac1feb19642cbb17291d43ca60fc1",
+          "receiptSha256": "78bc307842fde38735f30a93e1a982d18617827448b05b3df759f6ce6287d9ac",
+          "negativeReceiptSha256": "b8d16fd2efaeeeb08a86f5ebb9d886003b09156a9d8bbc579ae3baa2c275874a",
+          "captureMs": 3255,
+          "maskPixels": [
+            166581,
+            166606
+          ],
+          "status": "review-required"
+        }
+      ]
+    },
+    {
+      "batch": "cold-ports",
+      "planSha256": "182f377a29e8b302215b0675d63e2f19531ae4e5c4efa04e647872f32acdb55e",
+      "manifestSha256": "2ad3275a8f4c59a33e72d7752cdb1445a9df4bb6fe9f92fa9c38cd0af8d364f8",
+      "pid": 8864,
+      "preset": "detail-2048",
+      "subjects": [
+        {
+          "prefab": "TTCT1SubwayCar",
+          "entity": [
+            272957,
+            5
+          ],
+          "positive": "01/positive/4721741f59394072bb5814efe22149ea",
+          "negative": "01/negative/06371c387ce7431b96c97e9a5103c92c",
+          "receiptSha256": "cbc7f37588b0c45377d1d7d6d4c8a6499b569f728934b53d66ff5b29a87609be",
+          "negativeReceiptSha256": "0bb32747c6d2fe0e5834dad2ee87661ca438e801d084c75277975e8e8e0033ce",
+          "captureMs": 3523,
+          "maskPixels": [
+            100683,
+            100609
+          ],
+          "status": "review-required"
+        },
+        {
+          "prefab": "TTCT1Subway",
+          "entity": [
+            272987,
+            5
+          ],
+          "positive": "02/positive/cb00d011868d45288e7e0fcd31ca32be",
+          "negative": "02/negative/157bc610bd354ad7901433fee6873529",
+          "receiptSha256": "4938a20c27173b4b71dc6729be17b77dd50018e5eb4fa34a5fbade3c94702716",
+          "negativeReceiptSha256": "7d71759e88c1b6d08795ce7d5aa849f979821b196de856f9996e513da06eefcc",
+          "captureMs": 3342,
+          "maskPixels": [
+            100683,
+            100609
+          ],
+          "status": "review-required"
+        },
+        {
+          "prefab": "TTCOrionVII",
+          "entity": [
+            272981,
+            9
+          ],
+          "positive": "03/positive/24ad1809b7f24353b8f9db2ce875908b",
+          "negative": "03/negative/ddb44f5afc3d4c56a34b3a023e9c53a2",
+          "receiptSha256": "ba47d51170251fe0e65687060ceb325e1b85927d87d9978899bff92d1d28700e",
+          "negativeReceiptSha256": "f02d521de5b9aa5feaf9ae8bac47294059d7d26dadae3111446063774f0418fc",
+          "captureMs": 3218,
+          "maskPixels": [
+            164569,
+            163982
+          ],
+          "status": "review-required"
+        },
+        {
+          "prefab": "GOMCID4505",
+          "entity": [
+            273016,
+            3
+          ],
+          "positive": "04/positive/2ea13c85848e4b33b950afefab86eadc",
+          "negative": "04/negative/066e9eebcfc84d8ead2cf15fddae8c15",
+          "receiptSha256": "e436d18fbf831d1ea03e414676320b32cc2523f2db7134d5702f55a7a130a208",
+          "negativeReceiptSha256": "92abf2eb2a3c121f8b443fa20a69665dd0c10513f56d63b58e9c4b221bbdc708",
+          "captureMs": 3190,
+          "maskPixels": [
+            166579,
+            166606
+          ],
+          "status": "review-required"
+        },
+        {
+          "prefab": "TTCNovaLFS",
+          "entity": [
+            273000,
+            11
+          ],
+          "positive": "05/positive/72b4d1f461714d45a0327306ee28f5b5",
+          "negative": "05/negative/541273c8499448d4b230f6f1c36b8d14",
+          "receiptSha256": "3db093c00dd63c5987898f8a7ba03b7b260f0049635a6d60a4015614d203eb34",
+          "negativeReceiptSha256": "bf57cdf348821744a6278926ceadf0baf7fc91198366b38a25d7b10240b11674",
+          "captureMs": 3240,
+          "maskPixels": [
+            107634,
+            107669
+          ],
+          "status": "review-required"
+        },
+        {
+          "prefab": "GOEnviro500",
+          "entity": [
+            273016,
+            7
+          ],
+          "positive": "06/positive/1f22d52936f54778885d4da55ea27cc5",
+          "negative": "06/negative/6ae789b230874abca808ada3b74b977b",
+          "receiptSha256": "0cb024125280570ec04877cb6d525d1a99af2d52e897b666ed65fdfe64692c00",
+          "negativeReceiptSha256": "99071300df87a12cc84149a4342ba6180f72187aacceb7c1698405fe6359c9bf",
+          "captureMs": 3170,
+          "maskPixels": [
+            231989,
+            231928
+          ],
+          "status": "review-required"
+        }
+      ]
+    }
+  ]
+}

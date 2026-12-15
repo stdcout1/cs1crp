@@ -1,0 +1,8 @@
+{
+ "sharedAssets": {
+  "GOMCID4505_LOD1_BaseColor.png": "GOMCID4505_BaseColor.png",
+  "GOMCID4505_LOD1_Normal.png": "GOMCID4505_Normal.png",
+  "GOMCID4505_LOD1_MaskMap.png": "GOMCID4505_MaskMap.png",
+  "GOMCID4505_LOD1_ControlMask.png": "GOMCID4505_ControlMask.png"
+ }
+}

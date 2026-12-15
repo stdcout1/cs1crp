@@ -1,0 +1,93 @@
+{
+  "_why": "Inputs for `blender -b --python tools/blender/rig_d4505.py -- ports/GOMCID4505.rig.json`. The spec is committed so the asset can be rebuilt from the dump without the scratch files.",
+  "prefix": "GOMCID4505",
+  "source": "out/recon/mci-d4505-go/meshes/Cube_Instance.obj",
+  "parity": "negate_x",
+  "parity_why": "tools/dump.py copies Unity (left-handed) vertices straight into a right-handed OBJ, so the dumped mesh arrives reflected and the artwork reads backwards on EVERY face. uvaudit's handedness is the camera-independent measure: 311 unmirrored / 1223 mirrored as dumped, versus 1223 / 311 with x negated. A render cannot distinguish these, because a mirrored model and a mirrored picture look identical.",
+  "ground_to_zero": true,
+  "bones": [
+    {
+      "name": "TireFront_L",
+      "x": -1.0473934,
+      "y": 0.5034533,
+      "z": 3.1990998,
+      "role": "SteeringTire"
+    },
+    {
+      "name": "TireFront_R",
+      "x": 1.0473945,
+      "y": 0.5034533,
+      "z": 3.1990995,
+      "role": "SteeringTire"
+    },
+    {
+      "name": "TireRear1_L",
+      "x": -0.9559321,
+      "y": 0.5034503,
+      "z": -5.3740072,
+      "role": "RollingTire"
+    },
+    {
+      "name": "TireRear1_R",
+      "x": 0.9559302,
+      "y": 0.5034503,
+      "z": -5.3740072,
+      "role": "RollingTire"
+    },
+    {
+      "name": "TireRear2_L",
+      "x": -1.0473951,
+      "y": 0.5034499,
+      "z": -6.4556723,
+      "role": "RollingTire"
+    },
+    {
+      "name": "TireRear2_R",
+      "x": 1.0473928,
+      "y": 0.5034499,
+      "z": -6.4556723,
+      "role": "RollingTire"
+    }
+  ],
+  "bones_why": "These are CS1 VehicleInfoGen.m_tyres verbatim (x, y, z, radius) in metres, which the shader also consumes as _TyreLocation0..5. They are not estimates: the mesh's own wheel islands sit at exactly these centres (isl6..isl11 centroid distance 0.000 m from each). Single front axle at z=+3.199, rear tandem at z=-5.374 and -6.456, wheelbase 9.6548 m, gauge 2.0948 m.",
+  "wheel": {
+    "radius": 0.51546955,
+    "xband": 0.3,
+    "eps": 0.02
+  },
+  "wheel_why": "Measured, not chosen. With radius+0.02 m and |x - tyre_x| <= 0.30 m the six wheels take exactly 115 vertices each (34 tyre + 32 + 32 + 17 rim islands) and every one of the 1492 vertices lands in exactly one bone, with no island split across two.",
+  "lods": [
+    {
+      "out": "ProjectFiles/GOMCID4505/GOMCID4505.fbx",
+      "name": "GOMCID4505",
+      "max_tris": null
+    }
+  ],
+  "textures": {
+    "mainTex": "out/recon/mci-d4505-go/textures/MainTex.png",
+    "xysMap": "out/recon/mci-d4505-go/textures/XYSMap.png",
+    "aciMap": "out/recon/mci-d4505-go/textures/ACIMap.png",
+    "converter": "tools/tocs2.py convert_texture_set(maintex, xysmap, acimap, out_dir, 'GOMCID4505', metallic=0.0, subtract_neutral_emissive=True)",
+    "why": "The package also carries a 128 px trio (67a4a500/a55f5ec5/8e664fbd) that is a plain downscale of MainTex (mean abs diff 7.18, versus 95.15 vertically flipped), i.e. the LOD material. The CS2 set is built from the 1024 px maps only."
+  },
+  "measurements": {
+    "dims_m": [
+      3.4076,
+      3.4212,
+      13.7508
+    ],
+    "length_target_m": 13.75,
+    "length_why": "The unscaled source body is 13.7508 m long, so the 13.75 m target needs no scaling. Scaling would move the wheel centres off the tyres.",
+    "front_axle_z": 3.199,
+    "rear_axles_z": [
+      -5.374,
+      -6.456
+    ],
+    "wheelbase_m": 9.6548,
+    "gauge_m": 2.0948
+  },
+  "lod1": {
+    "tool": "tools/blender/vehicle_lod.py",
+    "ratio": 0.599
+  }
+}

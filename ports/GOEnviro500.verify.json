@@ -1,0 +1,124 @@
+{
+ "subject": "GOEnviro500",
+ "ok": true,
+ "errors": 0,
+ "warnings": 0,
+ "findings": [
+  {
+   "level": "INFO",
+   "code": "live.no_consist",
+   "message": "GOEnviro500 is a road vehicle: no VehicleCarriageElement buffer is expected, and none was found. The carriage checks do not apply."
+  }
+ ],
+ "facts": {
+  "assetPrefab": "GOEnviro500_e85ad86eb0525bc29d0f85f124fe02ed.Prefab",
+  "prefabType": "Game.Prefabs.CarPrefab",
+  "fields": {
+   "m_MaxSpeed": 72.0,
+   "m_Acceleration": 1.0,
+   "m_Braking": 2.0,
+   "m_EnergyType": 1,
+   "PublicTransport.m_TransportType": 0,
+   "PublicTransport.m_PassengerCapacity": 110.0,
+   "PublicTransport.m_Purposes": 1,
+   "m_SizeClass": 2
+  },
+  "bones": {
+   "LOD0": {
+    "GOEnviro500_RootBone": 0,
+    "GOEnviro500_TyreFrontL": 5,
+    "GOEnviro500_TyreFrontR": 5,
+    "GOEnviro500_TyreMidL": 4,
+    "GOEnviro500_TyreMidR": 4,
+    "GOEnviro500_TyreRearL": 4,
+    "GOEnviro500_TyreRearR": 4
+   },
+   "LOD1": {
+    "GOEnviro500_RootBone": 0,
+    "GOEnviro500_TyreFrontL": 5,
+    "GOEnviro500_TyreFrontR": 5,
+    "GOEnviro500_TyreMidL": 4,
+    "GOEnviro500_TyreMidR": 4,
+    "GOEnviro500_TyreRearL": 4,
+    "GOEnviro500_TyreRearR": 4
+   }
+  },
+  "lodEntries": 1,
+  "geometry": {
+   "LOD0": {
+    "fbxTris": 580,
+    "fbxVerts": 734,
+    "m_IndexCount": 1740.0,
+    "m_VertexCount": 736.0,
+    "bounds": {
+     "prefab": [
+      -1.461208,
+      -2.38418579e-07,
+      -7.060896,
+      1.46120775,
+      5.071352,
+      7.060896
+     ],
+     "fbx_m": [
+      -1.461208038330078,
+      -3.0863269785186275e-07,
+      -7.06089599609375,
+      1.461208038330078,
+      5.0713525390625,
+      7.06089599609375
+     ]
+    }
+   },
+   "LOD1": {
+    "fbxTris": 580,
+    "fbxVerts": 734,
+    "m_IndexCount": 1740.0,
+    "m_VertexCount": 736.0,
+    "bounds": {
+     "prefab": [
+      -1.461208,
+      -2.38418579e-07,
+      -7.060896,
+      1.46120775,
+      5.071352,
+      7.060896
+     ],
+     "fbx_m": [
+      -1.461208038330078,
+      -3.0863269785186275e-07,
+      -7.06089599609375,
+      1.461208038330078,
+      5.0713525390625,
+      7.06089599609375
+     ]
+    }
+   }
+  },
+  "boundMesh": "GOEnviro500 Mesh_cc9fdc1012d6bf3db679aff1229c21a5.Prefab",
+  "carriages": {
+   "declaredLength": null,
+   "entries": 0,
+   "stateDeclared": null
+  },
+  "live": {
+   "entity": 22709,
+   "derived": {
+    "CarData.m_MaxSpeed": 20,
+    "CarData.m_EnergyType": "Fuel",
+    "CarData.m_Acceleration": 1,
+    "CarData.m_Braking": 2,
+    "CarData.m_SizeClass": "Large",
+    "PublicTransportVehicleData": {
+     "m_TransportType": "Bus",
+     "m_PassengerCapacity": 110,
+     "m_PurposeMask": "TransportLine",
+     "m_MaintenanceRange": 200000
+    },
+    "transportType": "Bus",
+    "purposeMask": "TransportLine"
+   },
+   "ecsCount": 0,
+   "trainEngineCount": {}
+  }
+ }
+}

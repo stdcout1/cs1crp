@@ -1,0 +1,222 @@
+{
+ "_why": "Recorded live state to REPLAY onto a re-import. The importer resets bone roles, stats, m_Carriages AND m_AddReversedEndCarriage (it copies them from the template), so this file is the replay source and restoring is a replay, not a re-derivation. m_AddReversedEndCarriage=false is deliberate: the GO MP36PH is loco-hauled, so the engine must appear once, not at both ends.",
+ "recordedAt": "2026-12-14T05:38:57+00:00",
+ "asset": "GOMP36PH",
+ "assetFolder": "C:\\Users\\dev01\\projects\\cs1crp\\ProjectFiles\\GOMP36PH",
+ "preset": "ExistingPrefab",
+ "template": "NA_TrainPassengerEngine01",
+ "enginePrefab": {
+  "name": "GOMP36PH",
+  "prefabType": "MultipleUnitTrainFrontPrefab",
+  "stats": {
+   "m_MaxSpeed": 86.4,
+   "m_EnergyType": "Fuel",
+   "m_Acceleration": 1,
+   "m_Braking": 2
+  },
+  "m_AddReversedEndCarriage": false,
+  "m_MinMultipleUnitCount": 1,
+  "m_MaxMultipleUnitCount": 1,
+  "m_TrackType": "Train",
+  "m_Carriages": [
+   {
+    "m_Carriage": "GOMP36PHCoach",
+    "m_MinCount": 6,
+    "m_MaxCount": 6,
+    "m_Direction": "Random",
+    "evidence": "ECS VehicleCarriageElement[0].m_Prefab.Index=22696"
+   },
+   {
+    "m_Carriage": "GOMP36PHCab",
+    "m_MinCount": 1,
+    "m_MaxCount": 1,
+    "m_Direction": "Random",
+    "evidence": "ECS VehicleCarriageElement[1].m_Prefab.Index=22678"
+   }
+  ]
+ },
+ "meshes": {
+  "GOMP36PH Mesh": {
+   "boneRoles": [
+    {
+     "name": "GOMP36PH_RootBone",
+     "m_Type": "None",
+     "position": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "m_ParentId": null
+    },
+    {
+     "name": "GOMP36PH_BogieFront",
+     "m_Type": "TrainBogie",
+     "position": {
+      "x": 0,
+      "y": 0.48,
+      "z": 5.8
+     },
+     "m_ParentId": null
+    },
+    {
+     "name": "GOMP36PH_BogieRear",
+     "m_Type": "TrainBogie",
+     "position": {
+      "x": 0,
+      "y": 0.48,
+      "z": -5.76
+     },
+     "m_ParentId": null
+    },
+    {
+     "name": "GOMP36PH_WalkwayRear",
+     "m_Type": "VehicleConnection",
+     "position": {
+      "x": 0,
+      "y": 1.9,
+      "z": -9.405
+     },
+     "m_ParentId": null
+    }
+   ],
+   "lodMeshEntries": [
+    {
+     "m_IndexCount": 1857,
+     "m_VertexCount": 1197,
+     "m_MeshCount": 1,
+     "m_IsImpostor": false,
+     "m_SurfaceArea": 316.828217
+    }
+   ],
+   "m_IndexCount": 5310,
+   "m_VertexCount": 2378
+  },
+  "GOMP36PH_LOD1 Mesh": {
+   "boneRoles": [
+    {
+     "name": "GOMP36PH_RootBone",
+     "m_Type": "None",
+     "position": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "m_ParentId": null
+    },
+    {
+     "name": "GOMP36PH_BogieFront",
+     "m_Type": "TrainBogie",
+     "position": {
+      "x": 0,
+      "y": 0.48,
+      "z": 5.8
+     },
+     "m_ParentId": null
+    },
+    {
+     "name": "GOMP36PH_BogieRear",
+     "m_Type": "TrainBogie",
+     "position": {
+      "x": 0,
+      "y": 0.48,
+      "z": -5.76
+     },
+     "m_ParentId": null
+    },
+    {
+     "name": "GOMP36PH_WalkwayRear",
+     "m_Type": "VehicleConnection",
+     "position": {
+      "x": 0,
+      "y": 1.9,
+      "z": -9.405
+     },
+     "m_ParentId": null
+    }
+   ],
+   "lodMeshEntries": [],
+   "m_IndexCount": 1857,
+   "m_VertexCount": 1197
+  }
+ },
+ "preImportImportedData": {
+  "GOMP36PH/GOMP36PH Mesh_38314672eac2fc1d746b3cdd8ae5dc47.Prefab": {
+   "bytes": 10834,
+   "cid": "f5341999145cec5deba3b0c61bae56de"
+  },
+  "GOMP36PH/GOMP36PH_000ef3b8579b491b168c6dd26fbbf50d.Prefab": {
+   "bytes": 7005,
+   "cid": "c9362d5d1def20bdca3330bfac855c32"
+  },
+  "GOMP36PH/GOMP36PH_LOD1 Mesh_0747064247a10fa87dc233976183bb3a.Prefab": {
+   "bytes": 10253,
+   "cid": "cf72a51a93610679c91d73e4c4fd1c67"
+  },
+  "GOMP36PH_317c9cd737fa86cddc6b18ce11541034.Geometry": {
+   "bytes": 26216,
+   "cid": "4594e31dfa51ecd97ee4730829118402"
+  },
+  "GOMP36PH_50061efef1be75072875f37c8906d4d1.Geometry": {
+   "bytes": 26216,
+   "cid": "5396a9ead12f47a572984ccd62234a53"
+  },
+  "GOMP36PH_5dd5f550f75689b6dffb23c2bf3c48e9.Surface": {
+   "bytes": 171,
+   "cid": "2e877988dbe99c90b7cde59c35f2513f"
+  },
+  "GOMP36PH_BaseColor_dc156a2ebf145e89e172aeee0b3846b3.Texture": {
+   "bytes": 1398146,
+   "cid": "0e20475de5c58c610c526eca3e490277"
+  },
+  "GOMP36PH_ControlMask_b2c66b7f851ae2b58ca3165e457fcd71.Texture": {
+   "bytes": 1398146,
+   "cid": "33ff56008100c9026ad8829d631ae306"
+  },
+  "GOMP36PH_LOD1_3c41f8e272f4ba1ef962367e9a7d0ca4.Surface": {
+   "bytes": 171,
+   "cid": "473e1277a953c768d94735cc27f9ca52"
+  },
+  "GOMP36PH_LOD1_5e6f7cf6fae725f91cf2309e14cb077d.Geometry": {
+   "bytes": 15771,
+   "cid": "b7228e683d823d594c72d6defb9fec06"
+  },
+  "GOMP36PH_LOD1_67d1f68dd4b76b81c8270b620b43df1b.Surface": {
+   "bytes": 171,
+   "cid": "63997ed85d09ffe9e80c30252f1b3fd4"
+  },
+  "GOMP36PH_LOD1_755642d4e550aa3fd2a916218fa336c0.Geometry": {
+   "bytes": 15771,
+   "cid": "b2686719ec2c9b553ed475ee1c43e2aa"
+  },
+  "GOMP36PH_LOD2_52f35af3933eeaba235ed491a8037563.Geometry": {
+   "bytes": 8388,
+   "cid": "6a38d97828a05560b66a68cf3542e97f"
+  },
+  "GOMP36PH_LOD2_ab48b3af6bfe9a880328f373424c3bf4.Surface": {
+   "bytes": 171,
+   "cid": "b7bfd60f5f08c06b6fb64920e4cb615b"
+  },
+  "GOMP36PH_MaskMap_c2bf4f44fe8b630d0e27c5aec44c52e4.Texture": {
+   "bytes": 1398146,
+   "cid": "b251420897f110388278788f58f8ca70"
+  },
+  "GOMP36PH_Normal_0051ca6fbae3bac09267f4a23bec016b.Texture": {
+   "bytes": 1398146,
+   "cid": "665c38a0a48cc6ac4dc87bebc9c34a81"
+  },
+  "GOMP36PH_cce1d0e049f7492f1efd4a008d76bc4d.Surface": {
+   "bytes": 171,
+   "cid": "2a8c97dcbef9d10d37e6bb77e43aac89"
+  }
+ },
+ "changelog": [
+  {
+   "at": "2026-12-14",
+   "field": "m_AddReversedEndCarriage",
+   "from": true,
+   "to": false,
+   "why": "The GO logo/consist was MU-modelled: one engine plus a REVERSED copy of itself at the far end. Setting this false drops the Reversed VehicleCarriageElement entirely (ECS 3 -> 2 elements), leaving a single engine hauling the GO coaches.",
+   "evidence": "MultipleUnitTrainFrontPrefab.cs:52-56 adds element only when true; TransportVehicleSelectData.cs:270-289 materialises it. Verified live: ECS VehicleCarriageElement went 3 -> 2 after the flip."
+  }
+ ]
+}

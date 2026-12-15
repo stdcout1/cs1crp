@@ -1,0 +1,67 @@
+#!/bin/sh
+# Pre-commit gate: an asset folder that no longer preflights cannot be committed.
+#
+# Turn it on once per clone (the directory lives in the repo, so it is reviewable
+# and survives a fresh checkout; .git/hooks/ does not):
+#
+#     git config core.hooksPath .githooks
+#
+# What it does: `tools/iterate.py --hook`, which runs the 0.3 s/folder
+# `--no-render` path over ONLY the asset folders this commit touches. A commit
+# that changes no ProjectFiles/<name>/... and no ports/<name>.* runs nothing --
+# docs and tool changes are never blocked. Quiet on success; on failure it prints
+# the failing asset and its errors and exits 1.
+#
+# Escape hatch, one commit at a time:
+#
+#     CS1CRP_SKIP_ITERATE=1 git commit -m "..."
+#
+# The decision logic lives in tools/iterate.py::hook_decision (and is pinned
+# offline by tests/test_iterate_hook.py). This file is only the caller.
+#
+# No `set -e`: every failure below is a reason to SKIP the gate, not to fail the
+# commit, and `set -e` turns the first one (`git` not on PATH, a worktree whose
+# toplevel cannot be resolved) into exit 127 -- a blocked commit with no
+# explanation, which is the one behaviour this hook must never have.
+
+root=$(git rev-parse --show-toplevel 2>/dev/null) || root=
+if [ -z "$root" ]; then
+    # Cannot even locate the tree: no message, because this fires on every commit
+    # in a checkout it cannot judge, and a gate that nags is a gate that is turned
+    # off. Nothing is silently passed either -- there is nothing here to check.
+    exit 0
+fi
+
+# Python, found without assuming a venv is active. ITERATE_PYTHON overrides.
+py=${ITERATE_PYTHON:-}
+if [ -z "$py" ]; then
+    for cand in python python3 py; do
+        if command -v "$cand" >/dev/null 2>&1; then py=$cand; break; fi
+    done
+fi
+if [ -z "$py" ]; then
+    # No interpreter is not a reason to block someone's commit; say so loudly.
+    echo "pre-commit: no python found -- skipping the iterate gate" >&2
+    exit 0
+fi
+
+if [ ! -f "$root/tools/iterate.py" ]; then
+    echo "pre-commit: tools/iterate.py is missing -- skipping the iterate gate" >&2
+    exit 0
+fi
+
+# This repo is checked out as several simultaneous worktrees sharing one config,
+# so `core.hooksPath` is visible from a checkout whose tools/iterate.py may be an
+# older revision that has no --hook. A gate that cannot run is not a failure:
+# say so and let the commit through.
+#
+# Probe the source text, not `--help`: iterate.py imports numpy and the sibling
+# tools at module level, so `--help` also fails on a half-set-up environment and
+# that failure would be indistinguishable from "this revision is too old".
+# Silent, because this fires on every commit in the other worktrees sharing
+# this git dir and a gate that nags from a checkout it cannot judge is noise.
+if ! grep -q -- '--hook' "$root/tools/iterate.py" 2>/dev/null; then
+    exit 0
+fi
+
+exec "$py" "$root/tools/iterate.py" --hook

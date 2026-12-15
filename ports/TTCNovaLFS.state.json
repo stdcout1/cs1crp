@@ -1,0 +1,41 @@
+{
+  "asset": "TTCNovaLFS",
+  "preset": "ExistingPrefab",
+  "template": "Bus03",
+  "prefabType": "CarPrefab",
+  "fields": {
+    "m_MaxSpeed": 72,
+    "m_Acceleration": 1.0,
+    "m_Braking": 2.0,
+    "m_EnergyType": "Fuel",
+    "PublicTransport.m_TransportType": "Bus",
+    "PublicTransport.m_PassengerCapacity": 120,
+    "PublicTransport.m_Purposes": "TransportLine"
+  },
+  "boneRoles": {
+    "TTCNovaLFS_RootBone": "None",
+    "TTCNovaLFS_TireFront_L": "SteeringTire",
+    "TTCNovaLFS_TireFront_R": "SteeringTire",
+    "TTCNovaLFS_TireMid_L": "RollingTire",
+    "TTCNovaLFS_TireMid_R": "RollingTire",
+    "TTCNovaLFS_TireRear_L": "RollingTire",
+    "TTCNovaLFS_TireRear_R": "RollingTire"
+  },
+  "source": {
+    "workshop": "255710/2559042677 TTCNovaLFS60 (CS1 articulated bus, front half + trailer half)",
+    "dump": "out/recon/TTCNovaLFS60/",
+    "rig": "ports/TTCNovaLFS.rig.json",
+    "physics": "CS1 VehicleInfoGen: m_maxSpeed 20.0 m/s -> 72 km/h; m_acceleration 1.0 and m_braking 2.0 transfer unchanged (docs/PORT-ARCHETYPES.md). m_EnergyType Fuel is the caller's choice: CS1 VehicleInfo has no energy field and the Nova LFS is a diesel bus.",
+    "capacity": "CS1 BusAI m_passengerCapacity = 120 on this asset; vanilla Bus03 is 80, so this is measured not inherited.",
+    "purposes": "Bus03 inherits PublicTransport.m_Purposes = Evacuation, which dispatches no transport line at all (PublicTransport.cs:33) while m_TransportType still reads healthy. TransportLine and Bus are therefore both stated explicitly.",
+    "articulation": "NOT MODELLED, disclosed deliberately. The two CS1 halves are joined into one rigid 18.600 m mesh at the bellows (offset_z -8.835 m, derived from rib planes that match to 1 mm) and the trailer's articulation kingpin is deleted. CS2 has no articulated bus archetype; CarTrailerPrefab was rejected because it is a towbar tow (m_FixedTractor / m_AttachOffset / TrailerMovementType) and the rear half would swing like a caravan. So the bus drives and turns as one rigid body and the bellows does not articulate.",
+    "noCarriages": "A CarPrefab is ONE rigid vehicle and carries no m_Carriages list; the consist/array keys belong to train and multi-unit prefabs and declaring them here would be the GOMP36PH-shaped mistake.",
+    "boneRoleEvidence": "Vanilla Bus03 carries exactly this shape: RootBone None, two front tyres SteeringTire at x +-1.08, four rear tyres RollingTire. Names must be <Name>_Tire* and nothing else -- Bus03 also ships a generated BusMirrored03_* set, so a second hand-authored set would collide. Roles are CS2 BoneType enum names, never indexes.",
+    "positions": "Metres, FBX file space (+Z = front), AFTER the +4.0306 m centring shift the rig applies. Measured wheel centres: CS1 m_tyres radii are 0.48381 m and the mesh islands were measured to that same radius. Both LODs share these positions exactly -- the game drives one bone set and a LOD whose bones sit elsewhere snaps the wheels off the body at the switch."
+  },
+  "notes": [
+    "The bellows does not articulate. It is frozen into the single mesh and this is disclosed, not silently omitted.",
+    "Livery: TTC red is baked into _BaseColor from the _ACIMap.G colour-variation mask (11.04% of texels), because the stripe exists in no CS1 texture and a straight copy renders a white bus. The variation colour was measured off the shipped Steam preview, not chosen by eye.",
+    "End caps use island-local UV repair; the rotated rear 85 display also needs a local vertical reflection in the atlas; the flanks legitimately have opposite UV handedness (two-sided art) and are not symmetric."
+  ]
+}

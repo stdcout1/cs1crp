@@ -1,0 +1,8 @@
+{
+  "sharedAssets": {
+    "TTCT1Subway_LOD1_BaseColor.png": "TTCT1Subway_BaseColor.png",
+    "TTCT1Subway_LOD1_ControlMask.png": "TTCT1Subway_ControlMask.png",
+    "TTCT1Subway_LOD1_MaskMap.png": "TTCT1Subway_MaskMap.png",
+    "TTCT1Subway_LOD1_Normal.png": "TTCT1Subway_Normal.png"
+  }
+}

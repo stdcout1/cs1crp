@@ -1,0 +1,72 @@
+{
+  "prefix": "TTCOrionVII",
+  "asset": "TTCOrionVII",
+  "source": {
+    "workshop": "TTC Orion VII, CS1 workshop package 2520548131",
+    "recon": "out/recon/TTCOrionVII",
+    "bodyMesh": "Group_032.obj (4543 verts, 3375 tris)",
+    "lodMesh": "Group_031.obj (178 verts, 160 tris)",
+    "note": "CS1 body faces +Z (destination sign, windscreen, headlamps and the front door at z=+5.16 all at +Z). CS2 also wants the nose at +z (vanilla Bus03_TireFront_* sit at z=+3.3435), so no 180 deg turn is applied. flip_front is false and that is measured, not assumed."
+  },
+  "flip_front": false,
+  "tyreBones": {
+    "TireFront_L": "SteeringTire",
+    "TireFront_R": "SteeringTire",
+    "TireRear_L": "RollingTire",
+    "TireRear_R": "RollingTire"
+  },
+  "lods": [
+    {
+      "in": "out/recon/TTCOrionVII/meshes/Group_032.obj",
+      "out": "ProjectFiles/TTCOrionVII/TTCOrionVII.fbx",
+      "name": "TTCOrionVII",
+      "radiusTolerance": 1.12,
+      "radiusToleranceWhy": "Body tyres are true discs: tread/hub/rim reach 0.99-1.01 x radius. Every measured wheel-arch island on this mesh reaches >=1.136 x, so 1.12 separates them with margin. Measured, not guessed.",
+      "tyres": {
+        "TireFront_L": [
+          -1.129914,
+          0.5172226,
+          3.969861,
+          0.4838126
+        ],
+        "TireFront_R": [
+          1.129914,
+          0.5172226,
+          3.969861,
+          0.4838126
+        ],
+        "TireRear_L": [
+          -1.129914,
+          0.4848026,
+          -3.287168,
+          0.4858026
+        ],
+        "TireRear_R": [
+          1.154915,
+          0.5060583,
+          -3.256707,
+          0.4838125
+        ]
+      },
+      "uvFixRects": [
+        [
+          0,
+          0.25,
+          0.95,
+          1
+        ],
+        [
+          0.251,
+          0.495,
+          0.95,
+          1
+        ]
+      ],
+      "uvFixRectsWhy": "Two full-width bands for opposite ends, each reflected around its own island centre. The rear number display is rotated in the atlas; tools/orion_maps.py corrects it separately."
+    }
+  ],
+  "lod1": {
+    "tool": "tools/blender/vehicle_lod.py",
+    "ratio": 0.58
+  }
+}

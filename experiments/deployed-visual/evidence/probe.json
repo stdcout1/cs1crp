@@ -1,0 +1,114 @@
+{
+  "runs": {
+    "lod0": {
+      "status": 0,
+      "wall_seconds": 0.4194
+    },
+    "lod1": {
+      "status": 0,
+      "wall_seconds": 0.3909
+    },
+    "repeat_copy": {
+      "status": 0,
+      "wall_seconds": 0.455
+    },
+    "wrong_lod_comparison": {
+      "status": 1,
+      "wall_seconds": 0.1903,
+      "stderr": "refused: reference state/asset/LOD mismatch"
+    },
+    "undeclared_lod": {
+      "status": 1,
+      "wall_seconds": 0.1658,
+      "stderr": "refused: LOD2 not declared: 1 secondary LOD(s)"
+    },
+    "wrong_vehicle": {
+      "status": 1,
+      "wall_seconds": 0.1673,
+      "stderr": "refused: wrong vehicle identity or inactive prefab"
+    },
+    "bound_wrong_map": {
+      "status": 1,
+      "wall_seconds": 0.1741,
+      "stderr": "refused: expected Texture v5, raw 2D clamp BC7-sRGB (108) mipchain"
+    },
+    "empty_geometry": {
+      "status": 1,
+      "wall_seconds": 0.1764,
+      "stderr": "refused: geometry GOMP36PHCoach_7523abf20cb5b6d19637b2415a369f2a.Geometry is empty"
+    },
+    "lod1_as_lod0": {
+      "status": 1,
+      "wall_seconds": 0.1796,
+      "stderr": "refused: geometry/render prefab count mismatch: 763 vertices, 1539 indices, 1 submeshes"
+    },
+    "uv_mirror": {
+      "status": 2,
+      "wall_seconds": 0.4229
+    }
+  },
+  "wrong_map_input": {
+    "path": "GOMP36PHCoach_MaskMap_245699194b3080c5a4832df25fc36b56.Texture",
+    "cid": "97fb3725f39a21bc5bc221aadd3087df",
+    "cid_sha256": "e5ce4ba4bef8fc2b057a3167c82235f8ccf48c1d8d3a5658931c07acd9a1e116",
+    "bytes": 1398146,
+    "sha256": "4af39fd879fede4700480a7faa2e9ee3f40361cfc8eaaa19c31cdfbdc5cb4bcb"
+  },
+  "mirrored_uv0_vertices": 8,
+  "mirror_vs_deployed": {
+    "right": {
+      "changed_pixels": 1331,
+      "inclusive_bbox": [
+        565,
+        122,
+        634,
+        154
+      ]
+    },
+    "left": {
+      "changed_pixels": 1331,
+      "inclusive_bbox": [
+        565,
+        122,
+        634,
+        154
+      ]
+    }
+  },
+  "authored_comparison": {
+    "kind": "authored FBX+PNG only; identical CPU camera/sampler",
+    "source": {
+      ".fbx": "28e0aee5addc7e94777c4b94c3406494faafb2847b3ca58af02f63c5c8598235",
+      "_BaseColor.png": "663fe8a1848cbd33e70863785f0662328eb86724e1340aa839b34d42887b080e"
+    },
+    "atlas_MAE_rgb_levels": {
+      "native_row_order": 62.05013656616211,
+      "reverse_native_rows": 0.04363123575846354
+    },
+    "matched_deployed_xyzuv_at_3_decimals": {
+      "X*1,Z*1": 8,
+      "X*-1,Z*1": 1402,
+      "X*1,Z*-1": 0,
+      "X*-1,Z*-1": 0
+    },
+    "emblem_z_u_medians": {
+      "deployed eye at +1X": [
+        0.660645,
+        0.181519
+      ],
+      "deployed eye at -1X": [
+        0.181519,
+        0.660645
+      ],
+      "authored_in_deployed_frame eye at +1X": [
+        0.18151,
+        0.66077
+      ],
+      "authored_in_deployed_frame eye at -1X": [
+        0.66077,
+        0.18151
+      ]
+    }
+  },
+  "all_root_inputs_byte_identical_after": true
+}

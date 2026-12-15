@@ -1,0 +1,9 @@
+{
+  "GOMP36PHCoach": {
+    "profile": "stock-spike-512-pitch12-fov10-ev14-singleLod",
+    "sourceRunId": "89e8a4f99f3b4c87b6c9bf64c4f60088",
+    "receiptSha256": "56437135c3b17ed115c760ae1f127ec437c4c90e93b161454c6e04f26fc1cab5",
+    "sourceArchive": "cs1crp-gap/out/asset-lab/20261214-171511/live-GOMP36PHCoach-1797290434451347100/positive/89e8a4f99f3b4c87b6c9bf64c4f60088",
+    "reviewEvidence": "Supervisor inspected both colours and masks: full static coach outline and both endpoints, no trees. Accepted masks ONLY. Entity 65710:71 suspended at (158,600,204), snapToTerrain false. Not evidence of placement, rig or livery: the mirrored 11-pixel logo was not accepted."
+  }
+}

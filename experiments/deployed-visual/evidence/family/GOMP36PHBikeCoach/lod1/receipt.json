@@ -1,0 +1,107 @@
+{
+  "inputs": {
+    "vehicle": {
+      "path": "GOMP36PHBikeCoach/GOMP36PHBikeCoach_0715078427fdee7a43f4b1bb54c640b4.Prefab",
+      "cid": "512057a09b336e95dff8e0acd0a3b482",
+      "cid_sha256": "5622b3bf332e2b54aa4347fc6eb06acf33d0056e24d5781f92b2024f7ded8e1a",
+      "bytes": 7993,
+      "sha256": "0d91a37d597b10d17fdaac44b770e2e0217725ae1497df9fd020440b099424b2"
+    },
+    "render_lod0": {
+      "path": "GOMP36PHBikeCoach/GOMP36PHBikeCoach Mesh_a3b2ad27cb87f8b5f1f785cfd51a0d9d.Prefab",
+      "cid": "c2780df3eb0e7b755071cc1c27fed1ef",
+      "cid_sha256": "89dd773d4ca4b05b9704c5ae5d8fb1859ff81bcb21ed1932bc61d745d242db16",
+      "bytes": 12900,
+      "sha256": "183ed7b93e1587b6543a2a050a8bac64e4bc8244628803686e7e678a5c5773a0"
+    },
+    "render_lod1": {
+      "path": "GOMP36PHBikeCoach/GOMP36PHBikeCoach_LOD1 Mesh_99631934ef0e025d456d40dd6d7a2509.Prefab",
+      "cid": "ffe80f6527b7ab3e301a4f98d1e7917d",
+      "cid_sha256": "edd0ddf743cb49f8759eaa0a2abf913b8336e57b30085ed6aa9629d75930ffce",
+      "bytes": 12321,
+      "sha256": "b36c606d98e03919cc9daa23504fa05275bd32bdf1c1ee6d5a481385e109d8dd"
+    },
+    "geometry": {
+      "path": "GOMP36PHBikeCoach_LOD1_a2d5f0b5d4f24cb52096ad6ea29276e4.Geometry",
+      "cid": "4c560f490c8d47309ff3aff2bcfe58bf",
+      "cid_sha256": "21d26d7e73134e256340fa5f3b10b8978d8b24f9f0057d3ff6a7f0c1bffc8c49",
+      "bytes": 9569,
+      "sha256": "18b93473966ddd9ecb904875881717a6ce015eaee6a0d6823dffc5f2357d39e8"
+    },
+    "surface": {
+      "path": "GOMP36PHBikeCoach_LOD1_f68409c615bc0cd96d1ba0d893fe6a7e.Surface",
+      "cid": "604d3a19a113d27833632e3db2afbcb8",
+      "cid_sha256": "660fa002f3f551a53b7fbdef77892dd18399de6299895bc3d2dbc03ab8e02624",
+      "bytes": 171,
+      "sha256": "fdc25c21626398bb562d370598bcb93b9848e35e68fd475ad496c5fc35552846"
+    },
+    "base_color": {
+      "path": "GOMP36PHBikeCoach_BaseColor_63f9c5c9dbb8cd541741a16dce1c50b1.Texture",
+      "cid": "5610944fc77a74b50cc7e130647f4854",
+      "cid_sha256": "3ef1e30c8940c6cfd9130004c33b6c62751a8d906d4e5ad3e1de61d67083abc9",
+      "bytes": 1398146,
+      "sha256": "54cb201697c19f85f14da7cd123fa32b9b52c7b2bea36b56d98513562d83c7e3"
+    }
+  },
+  "surface_slots": {
+    "_ControlMask": "55da9614e41dfea41e61d1a649b57917",
+    "_BaseColorMap": "5610944fc77a74b50cc7e130647f4854",
+    "_MaskMap": "01c57dbd482d12048d0ab61debb6dec8",
+    "_NormalMap": "5b486d89e0167a5fcc81635dd2653068"
+  },
+  "base_color": {
+    "width": 1024,
+    "height": 1024,
+    "mips": 11,
+    "format": 108,
+    "alpha_min": 254,
+    "mip0_offset": 18,
+    "mip0_bytes": 1048576,
+    "sha256_rgb": "a090be6c6631886eed16fce2b23a3c9516cebe95f9fa2dc2d2598d7208d44f3b"
+  },
+  "vertices": 763,
+  "triangles": 513,
+  "uv_slot": 4,
+  "declared_render_cids": [
+    "c2780df3eb0e7b755071cc1c27fed1ef",
+    "ffe80f6527b7ab3e301a4f98d1e7917d"
+  ],
+  "state": {
+    "stage": "deployed-basecolor-cpu-v1",
+    "asset": "GOMP36PHBikeCoach",
+    "vehicle": "512057a09b336e95dff8e0acd0a3b482",
+    "lod": 1,
+    "pose": "static-bind",
+    "size": [
+      1200,
+      288
+    ]
+  },
+  "root": "C:\\Users\\dev01\\projects\\cs1crp-as62-imported-render\\experiments\\deployed-visual\\local\\family.awc1nw\\gomp36ph_bikecoach",
+  "meshoptimizer": "C:\\Program Files\\Blender Foundation\\Blender 5.3\\blender.shared\\meshoptimizer.dll",
+  "meshoptimizer_sha256": "25539f89943c7a86f76f4e220a563988cff44cf25400f4186f58e7704e0f6ff9",
+  "load_seconds": 0.0214,
+  "views": {
+    "right": {
+      "png": "right.png",
+      "sha256_rgb": "fa1edb2b0da1fbdf812afc357328dddde281989051b932251cc40e551d23d3df",
+      "sha256_png": "b733fbae5ab4d322ceda8913f6bafd3da6dddc0aeef4f7e155d4b098476eb6c7",
+      "covered_pixels": 214977,
+      "seconds": 0.1395
+    },
+    "left": {
+      "png": "left.png",
+      "sha256_rgb": "13b27824d40e4269bd65fd14fdbf566c87d282778ecbf0ed5cc4e3e8591e53fd",
+      "sha256_png": "ac61c78aa69bc1f8466fdd1b82228a2c03d507d9e11714e22a64b118a16f562c",
+      "covered_pixels": 214977,
+      "seconds": 0.1163
+    }
+  },
+  "versions": {
+    "python": "3.11.9",
+    "numpy": "2.4.6",
+    "pillow": "10.1.0",
+    "zstandard": "0.26.0"
+  },
+  "seconds": 0.2802
+}

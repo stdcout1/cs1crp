@@ -1,0 +1,124 @@
+{
+ "subject": "GOMCID4505",
+ "ok": true,
+ "errors": 0,
+ "warnings": 0,
+ "findings": [
+  {
+   "level": "INFO",
+   "code": "live.no_consist",
+   "message": "GOMCID4505 is a road vehicle: no VehicleCarriageElement buffer is expected, and none was found. The carriage checks do not apply."
+  }
+ ],
+ "facts": {
+  "assetPrefab": "GOMCID4505_489c5e6f5c843fe2fa459c6dbca9c252.Prefab",
+  "prefabType": "Game.Prefabs.CarPrefab",
+  "fields": {
+   "m_MaxSpeed": 72.0,
+   "m_EnergyType": 1,
+   "m_Acceleration": 1.0,
+   "m_Braking": 2.0,
+   "PublicTransport.m_TransportType": 0,
+   "PublicTransport.m_Purposes": 1,
+   "PublicTransport.m_PassengerCapacity": 50.0
+  },
+  "bones": {
+   "LOD0": {
+    "GOMCID4505_RootBone": 0,
+    "GOMCID4505_TireFront_R": 5,
+    "GOMCID4505_TireFront_L": 5,
+    "GOMCID4505_TireRear1_R": 4,
+    "GOMCID4505_TireRear1_L": 4,
+    "GOMCID4505_TireRear2_R": 4,
+    "GOMCID4505_TireRear2_L": 4
+   },
+   "LOD1": {
+    "GOMCID4505_RootBone": 0,
+    "GOMCID4505_TireFront_R": 5,
+    "GOMCID4505_TireFront_L": 5,
+    "GOMCID4505_TireRear1_R": 4,
+    "GOMCID4505_TireRear1_L": 4,
+    "GOMCID4505_TireRear2_R": 4,
+    "GOMCID4505_TireRear2_L": 4
+   }
+  },
+  "lodEntries": 1,
+  "geometry": {
+   "LOD0": {
+    "fbxTris": 1534,
+    "fbxVerts": 1492,
+    "m_IndexCount": 4602.0,
+    "m_VertexCount": 4189.0,
+    "bounds": {
+     "prefab": [
+      -1.705539,
+      0.0,
+      -8.460978,
+      1.70208287,
+      3.42123985,
+      5.28977871
+     ],
+     "fbx_m": [
+      -1.702082977294922,
+      0.0,
+      -8.460977783203125,
+      1.7055389404296875,
+      3.421239929199219,
+      5.289778442382812
+     ],
+     "xMirrored": true
+    }
+   },
+   "LOD1": {
+    "fbxTris": 918,
+    "fbxVerts": 985,
+    "m_IndexCount": 2754.0,
+    "m_VertexCount": 2591.0,
+    "bounds": {
+     "prefab": [
+      -1.705539,
+      0.0,
+      -8.460978,
+      1.70208287,
+      3.42123985,
+      5.28977871
+     ],
+     "fbx_m": [
+      -1.702082977294922,
+      0.0,
+      -8.460977783203125,
+      1.7055389404296875,
+      3.421239929199219,
+      5.289778442382812
+     ],
+     "xMirrored": true
+    }
+   }
+  },
+  "boundMesh": "GOMCID4505 Mesh_12cd348550d5b8ce206be632f2361167.Prefab",
+  "carriages": {
+   "declaredLength": null,
+   "entries": 0,
+   "stateDeclared": null
+  },
+  "live": {
+   "entity": 22693,
+   "derived": {
+    "CarData.m_MaxSpeed": 20,
+    "CarData.m_EnergyType": "Fuel",
+    "CarData.m_Acceleration": 1,
+    "CarData.m_Braking": 2,
+    "PublicTransportVehicleData": {
+     "m_TransportType": "Bus",
+     "m_PassengerCapacity": 50,
+     "m_PurposeMask": "TransportLine",
+     "m_MaintenanceRange": 200000
+    },
+    "transportType": "Bus",
+    "purposeMask": "TransportLine"
+   },
+   "ecsCount": 0,
+   "trainEngineCount": {}
+  }
+ }
+}

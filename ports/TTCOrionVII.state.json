@@ -1,0 +1,66 @@
+{
+  "asset": "TTCOrionVII",
+  "preset": "ExistingPrefab",
+  "template": "Bus03",
+  "prefabType": "CarPrefab",
+  "fields": {
+    "m_MaxSpeed": 72,
+    "m_Acceleration": 1,
+    "m_Braking": 2,
+    "m_EnergyType": "Fuel",
+    "m_SizeClass": "Large",
+    "PublicTransport.m_TransportType": "Bus",
+    "PublicTransport.m_PassengerCapacity": 40,
+    "PublicTransport.m_Purposes": "TransportLine"
+  },
+  "boneRoles": {
+    "TTCOrionVII_RootBone": "None",
+    "TTCOrionVII_TireFront_L": "SteeringTire",
+    "TTCOrionVII_TireFront_R": "SteeringTire",
+    "TTCOrionVII_TireRear_L": "RollingTire",
+    "TTCOrionVII_TireRear_R": "RollingTire"
+  },
+  "source": {
+    "crp": "CS1 workshop package 2520548131 (TTC Orion VII)",
+    "recon": "out/recon/TTCOrionVII/manifest.json",
+    "bodyMesh": "meshes/Group_032.obj -- 4543 verts, 3375 tris",
+    "lodMesh": "Derived from the promoted rig via tools/blender/vehicle_lod.py, 0.58. Not Group_031.obj.",
+    "vehicleInfo": {
+      "m_maxSpeed": 20,
+      "m_acceleration": 1,
+      "m_braking": 2,
+      "m_turning": 0.2,
+      "capacity": 40,
+      "m_class": "Bus Vehicle",
+      "m_useColorVariations": true,
+      "m_dampers": 0.5,
+      "m_springs": 0.9,
+      "m_doors": [
+        [
+          1,
+          1.3,
+          0.44,
+          5.16
+        ],
+        [
+          2,
+          1.3,
+          0.44,
+          -0.98
+        ]
+      ]
+    },
+    "why_m_MaxSpeed": "CS1 VehicleInfo.m_maxSpeed is 20.0 m/s; CS2's m_MaxSpeed is km/h, so 20 * 3.6 = 72. This is the asset's own figure and deliberately not vanilla Bus03's 150, which is not a bus speed. Acceleration and braking are m/s^2 in both games and pass through unchanged.",
+    "why_m_EnergyType": "A TTC diesel bus; the manifest's VehicleInfo carries no electric fields.",
+    "why_m_PassengerCapacity": "The asset's own CS1 capacity, 40, against vanilla Bus03's 80.",
+    "why_PublicTransport_m_Purposes": "A Bus03 clone inherits PublicTransportPurpose.Evacuation (=2). PublicTransport.cs:33 only emits the transport-line modTags when (m_Purposes & TransportLine) != 0, so left alone the prefab reports a healthy m_TransportType=Bus and is never dispatched as a line.",
+    "why_PublicTransport_m_TransportType": "TransportType.cs:3-15, Bus = 0. Written explicitly rather than inherited, for the same reason as m_Purposes.",
+    "why_boneRoles": "Game.Objects.BoneType. ObjectInterpolateSystem.cs:3436 spins a RollingTire by dot(x3,y3)/max(0.01, bone.y) and :3452 uses bone.y as the radius in the SteeringTire atan, so bone.y is the tyre radius off the ground and the front axle must be SteeringTire, not RollingTire.",
+    "why_no_carriages": "A 12 m rigid bus modelled as one mesh. CS2 has no articulated-bus archetype (docs/PORT-ARCHETYPES.md), and a CarPrefab carries no VehicleCarriageElement graph."
+  },
+  "notes": [
+    "LOD1 uses the same five bones, centres and texture layout as the main mesh. The CS1 box-wheel LOD changed the overall extent by 19.7 cm.",
+    "Textures are not a straight rename and tools/orion_maps.py is the asset-specific transform (tools/tocs2.py is untouched). (1) BaseColor: the red livery lives in ACIMap G, not in MainTex -- CS1 multiplies near-white MainTex by _ColorV0=(1,0,0). The bake paints (251,22,19) into the 18323 masked texels, measured off the shipped SteamPreview screenshot. (2) MaskMap: XYS B is binary here and backwards for a vehicle (paint 255 = perfect mirror, glass and tyre 0), so smoothness is authored per class: paint 204, glass 235, rubber 40; 226769 / 33942 / 882 texels. (3) Emissive: ACIMap I minus its neutral 128 floor, because 93.86% of the body atlas is exactly 128 and a straight copy lit the whole bus at mid grey.",
+    "Inherited source defect, not a port defect: 32 single-sided body faces are coplanar with the LEFT REAR wheel's outer disc (atlas u 0.959..0.992 v 0.861..0.898, radius 0.446..0.497 m from the axle against a 0.220 m rim) and shade as a white grille with black slats over that one rim. Rendered from the source OBJ with a neutral material and no port maps, the slats appear on the same wheel, so the geometry is the CS1 author's. Vertex and face counts are identical before and after the rig (4543 verts, 3375 tris)."
+  ]
+}

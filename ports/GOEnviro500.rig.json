@@ -1,0 +1,56 @@
+{
+  "prefix": "GOEnviro500",
+  "tyre_radius": 0.6077,
+  "tyre_reach": 1.25,
+  "flip_front": false,
+  "lods": [
+    {
+      "in": "out/recon/GO_Enviro_update/meshes/Box003_Instance_0_Instance.obj",
+      "out": "ProjectFiles/GOEnviro500/GOEnviro500.fbx",
+      "name": "GOEnviro500"
+    },
+    {
+      "in": "out/recon/GO_Enviro_update/meshes/Box003_Instance_0_Instance.obj",
+      "out": "ProjectFiles/GOEnviro500/GOEnviro500_LOD1.fbx",
+      "name": "GOEnviro500_LOD1"
+    }
+  ],
+  "tyres": {
+    "TyreFrontL": [
+      -1.2307,
+      0.6067,
+      4.0965
+    ],
+    "TyreFrontR": [
+      1.2373,
+      0.6067,
+      4.0965
+    ],
+    "TyreMidL": [
+      -1.2747,
+      0.6067,
+      -2.4507
+    ],
+    "TyreMidR": [
+      1.2814,
+      0.6067,
+      -2.4507
+    ],
+    "TyreRearL": [
+      -1.2747,
+      0.6067,
+      -4.1527
+    ],
+    "TyreRearR": [
+      1.2814,
+      0.6067,
+      -4.1527
+    ]
+  },
+  "notes": {
+    "tyres": "x,y,z in game space, metres, copied from VehicleInfoGen.m_tyres of the CS1 asset (ADL Enviro 500 GO Bus_Data), one entry per wheel: _TyreLocation2/5 the front axle at z=+4.0965 (the front track is 4.4 cm narrower than the rear: -1.2307/+1.2373), then the rear tandem at z=-2.4507 and z=-4.1527 (track -1.2747/+1.2814). The asymmetry is in the source, not a transcription error, and it matters: ObjectInterpolateSystem.CalculateSteeringRadius picks the steering tyre by the bone's own x, so a front bone nudged outboard to match the rear would shift the steering axle the wrong way.",
+    "flip_front": "false because the CS1 mesh already points the way CS2 wants it. Measured, not assumed: the end cap at z=+6.35..+6.90 samples the atlas rectangle that carries the headlights, the destination sign and the GO nose badge (scratch/endcap_zpos.png), while z=-6.90..-6.82 samples the grille, YIELD decal and rear lamps (scratch/endcap_zneg.png). rig_train.py's flip exists for the MP36PH whose CS1 mesh faced -Z; this one does not.",
+    "uv_mirror": "The atlas is stored mirrored for GLYPHS ONLY; artwork placement is correct verbatim. Measured: the two flanks sample DIFFERENT bands (+X flank v 0.335..0.663, -X flank v 0.668..0.996) yet share identical u(z) slopes (a=-0.0722, b=0.4989), i.e. one flank is the mirrored duplicate of the other. So no single UV reflection can fix both: verbatim UVs give correct placement (roundel at the front, METROLINX toward the rear, matching the workshop Steam preview) with mirrored glyphs; mirror_u_all fixes the glyphs and drags the roundel to the rear; per-band reflection fixes one flank and breaks the other. The fix therefore lives in the atlas (tools/atlasfix_enviro500.py), which un-mirrors each measured glyph box in place. This is the same class of defect GOMP36PH had."
+  },
+  "u_reflect_rects": []
+}

@@ -1,0 +1,8 @@
+{
+  "sharedAssets": {
+    "GO_MP36PH_LOD1_BaseColor.png": "GO_MP36PH_BaseColor.png",
+    "GO_MP36PH_LOD1_ControlMask.png": "GO_MP36PH_ControlMask.png",
+    "GO_MP36PH_LOD1_MaskMap.png": "GO_MP36PH_MaskMap.png",
+    "GO_MP36PH_LOD1_Normal.png": "GO_MP36PH_Normal.png"
+  }
+}

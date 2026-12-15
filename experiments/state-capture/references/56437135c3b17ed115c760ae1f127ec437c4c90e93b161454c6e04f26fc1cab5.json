@@ -1,0 +1,108 @@
+{
+  "schema": 1,
+  "runId": "89e8a4f99f3b4c87b6c9bf64c4f60088",
+  "pid": 19488,
+  "issuedUtcMs": 1797290436017,
+  "startedUtcMs": 1797290436061,
+  "finishedUtcMs": 1797290437953,
+  "saveGuid": "c51c00000000000000000000000000a1",
+  "prefab": "GOMP36PHCoach",
+  "entityIndex": 65710,
+  "entityVersion": 71,
+  "expectedStateIds": [
+    "parked-yaw-minus90",
+    "parked-yaw-plus90"
+  ],
+  "views": [
+    {
+      "id": "parked-yaw-minus90",
+      "image": "parked-yaw-minus90.png",
+      "mask": "parked-yaw-minus90-mask.png",
+      "imageSha256": "361fb6e26c9aefe9abedf869d8263ac54a78e785ca8f8f44a73430fd7c90a7db",
+      "maskSha256": "bd47078caa41cf99a1950fc68ad047373efa58a65ae94b979560b3d2b83e33e3",
+      "imageBytes": 21709,
+      "maskBytes": 5013,
+      "width": 512,
+      "height": 512,
+      "maskPixels": 7500,
+      "foregroundColors": 3661,
+      "yawOffset": -90.0,
+      "subjectYaw": 0.0,
+      "cameraYaw": 90.0,
+      "cameraPitch": 12.0,
+      "cameraPosition": [
+        -4.907898,
+        636.9016,
+        204.0
+      ],
+      "fov": 10.0,
+      "distance": 166.547348,
+      "disableLodModels": true,
+      "lod": "stock single-LOD branch; numerical drawn mesh LOD not measured",
+      "timeOfDay": 14.5,
+      "dayOfYear": 0.5,
+      "fixedExposure": 14.0,
+      "sunDirection": [
+        -0.5,
+        0.7071068,
+        0.49999994
+      ],
+      "cloudiness": 0.0,
+      "fog": 0.0,
+      "precipitation": 0.0,
+      "entityPosition": [
+        158.0,
+        600.0,
+        204.0
+      ],
+      "frameWith": 121443,
+      "frameWithout": 121449
+    },
+    {
+      "id": "parked-yaw-plus90",
+      "image": "parked-yaw-plus90.png",
+      "mask": "parked-yaw-plus90-mask.png",
+      "imageSha256": "063843c49f441b1fdf7e44ab551107238cc4ff150e07910875deb8ede0689d74",
+      "maskSha256": "cf7555b9ff421e56bd9f57727c8a91bca401ed0e7bbbd3d1a40869b22947deb2",
+      "imageBytes": 21640,
+      "maskBytes": 5021,
+      "width": 512,
+      "height": 512,
+      "maskPixels": 7500,
+      "foregroundColors": 3645,
+      "yawOffset": 90.0,
+      "subjectYaw": 0.0,
+      "cameraYaw": 270.0,
+      "cameraPitch": 12.0,
+      "cameraPosition": [
+        320.9079,
+        636.9016,
+        204.0
+      ],
+      "fov": 10.0,
+      "distance": 166.547348,
+      "disableLodModels": true,
+      "lod": "stock single-LOD branch; numerical drawn mesh LOD not measured",
+      "timeOfDay": 14.5,
+      "dayOfYear": 0.5,
+      "fixedExposure": 14.0,
+      "sunDirection": [
+        0.5000001,
+        0.7071069,
+        -0.49999997
+      ],
+      "cloudiness": 0.0,
+      "fog": 0.0,
+      "precipitation": 0.0,
+      "entityPosition": [
+        158.0,
+        600.0,
+        204.0
+      ],
+      "frameWith": 121465,
+      "frameWithout": 121471
+    }
+  ],
+  "status": "captured",
+  "errors": []
+}

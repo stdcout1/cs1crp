@@ -1,0 +1,15 @@
+{
+  "runId": "0ac2866e0798417a90c0ea0b60193f5f",
+  "prefab": "GOMP36PHCoach",
+  "entity": [
+    65713,
+    15
+  ],
+  "saveGuid": "c51c00000000000000000000000000a1",
+  "source": "live-GOMP36PHCoach-1797289285313288600/positive/0ac2866e0798417a90c0ea0b60193f5f",
+  "verdict": "Supervisor rejected both views: moving tree needles outside and tree-shaped cutouts inside coach. NEGATIVE, never a reference.",
+  "masks": {
+    "parked-yaw-minus90": "c3e26d9eca8ea4601a592616e21fc1ed74928765fd6a042eeeeac82bd57887dc",
+    "parked-yaw-plus90": "5b2db2465c5679e8ee57249532363d9d44a12d28c6e8a491f8d876816745c470"
+  }
+}

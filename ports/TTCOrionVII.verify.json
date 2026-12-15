@@ -1,0 +1,120 @@
+{
+ "subject": "TTCOrionVII",
+ "ok": true,
+ "errors": 0,
+ "warnings": 0,
+ "findings": [
+  {
+   "level": "INFO",
+   "code": "live.no_consist",
+   "message": "TTCOrionVII is a road vehicle: no VehicleCarriageElement buffer is expected, and none was found. The carriage checks do not apply."
+  }
+ ],
+ "facts": {
+  "assetPrefab": "TTCOrionVII_9cb3fab04700e1c5bb33e66f8eeaa1eb.Prefab",
+  "prefabType": "Game.Prefabs.CarPrefab",
+  "fields": {
+   "m_MaxSpeed": 72.0,
+   "m_Acceleration": 1.0,
+   "m_Braking": 2.0,
+   "m_EnergyType": 1,
+   "m_SizeClass": 2,
+   "PublicTransport.m_TransportType": 0,
+   "PublicTransport.m_PassengerCapacity": 40.0,
+   "PublicTransport.m_Purposes": 1
+  },
+  "bones": {
+   "LOD0": {
+    "TTCOrionVII_RootBone": 0,
+    "TTCOrionVII_TireFront_L": 5,
+    "TTCOrionVII_TireFront_R": 5,
+    "TTCOrionVII_TireRear_L": 4,
+    "TTCOrionVII_TireRear_R": 4
+   },
+   "LOD1": {
+    "TTCOrionVII_RootBone": 0,
+    "TTCOrionVII_TireFront_L": 5,
+    "TTCOrionVII_TireFront_R": 5,
+    "TTCOrionVII_TireRear_L": 4,
+    "TTCOrionVII_TireRear_R": 4
+   }
+  },
+  "lodEntries": 1,
+  "geometry": {
+   "LOD0": {
+    "fbxTris": 3375,
+    "fbxVerts": 4543,
+    "m_IndexCount": 10125.0,
+    "m_VertexCount": 4782.0,
+    "bounds": {
+     "prefab": [
+      -1.292415,
+      -2.38418579e-07,
+      -6.053374,
+      1.292415,
+      3.08040047,
+      6.053374
+     ],
+     "fbx_m": [
+      -1.292415008544922,
+      -2.483140997355804e-07,
+      -6.0533740234375,
+      1.292415008544922,
+      3.080400390625,
+      6.0533740234375
+     ]
+    }
+   },
+   "LOD1": {
+    "fbxTris": 1957,
+    "fbxVerts": 2989,
+    "m_IndexCount": 5871.0,
+    "m_VertexCount": 3381.0,
+    "bounds": {
+     "prefab": [
+      -1.292415,
+      -2.38418579e-07,
+      -6.053374,
+      1.292415,
+      3.08040047,
+      6.053374
+     ],
+     "fbx_m": [
+      -1.292415008544922,
+      -2.483140997355804e-07,
+      -6.0533740234375,
+      1.292415008544922,
+      3.080400390625,
+      6.0533740234375
+     ]
+    }
+   }
+  },
+  "boundMesh": "TTCOrionVII Mesh_0067fc648ddd4264f4861e8c77fec622.Prefab",
+  "carriages": {
+   "declaredLength": null,
+   "entries": 0,
+   "stateDeclared": null
+  },
+  "live": {
+   "entity": 22674,
+   "derived": {
+    "CarData.m_MaxSpeed": 20,
+    "CarData.m_EnergyType": "Fuel",
+    "CarData.m_Acceleration": 1,
+    "CarData.m_Braking": 2,
+    "CarData.m_SizeClass": "Large",
+    "PublicTransportVehicleData": {
+     "m_TransportType": "Bus",
+     "m_PassengerCapacity": 40,
+     "m_PurposeMask": "TransportLine",
+     "m_MaintenanceRange": 200000
+    },
+    "transportType": "Bus",
+    "purposeMask": "TransportLine"
+   },
+   "ecsCount": 0,
+   "trainEngineCount": {}
+  }
+ }
+}

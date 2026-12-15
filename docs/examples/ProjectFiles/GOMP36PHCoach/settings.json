@@ -1,0 +1,8 @@
+{
+  "sharedAssets": {
+    "GOMP36PHCoach_LOD1_BaseColor.png": "GOMP36PHCoach_BaseColor.png",
+    "GOMP36PHCoach_LOD1_ControlMask.png": "GOMP36PHCoach_ControlMask.png",
+    "GOMP36PHCoach_LOD1_MaskMap.png": "GOMP36PHCoach_MaskMap.png",
+    "GOMP36PHCoach_LOD1_Normal.png": "GOMP36PHCoach_Normal.png"
+  }
+}

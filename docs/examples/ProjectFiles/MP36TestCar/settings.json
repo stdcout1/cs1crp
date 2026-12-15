@@ -1,0 +1,8 @@
+{
+  "sharedAssets": {
+    "MP36TestCar_LOD1_BaseColor.png": "MP36TestCar_BaseColor.png",
+    "MP36TestCar_LOD1_ControlMask.png": "MP36TestCar_ControlMask.png",
+    "MP36TestCar_LOD1_MaskMap.png": "MP36TestCar_MaskMap.png",
+    "MP36TestCar_LOD1_Normal.png": "MP36TestCar_Normal.png"
+  }
+}

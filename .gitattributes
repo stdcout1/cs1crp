@@ -1,0 +1,2 @@
+# The documented reference set size includes the manifest, also on Windows.
+tests/render-baselines/manifest.json text eol=lf

@@ -1,0 +1,244 @@
+{
+  "assets": {
+    "GOEnviro500": {
+      "dir": "tests/render-baselines/GOEnviro500",
+      "engine": "EEVEE",
+      "files": {
+        "GOEnviro500_left.png": {
+          "bytes": 161583,
+          "sha256": "65374e19715cec13ed8d01ef9d62e53f5770c58fe86ee64e400f8622512275dd"
+        },
+        "GOEnviro500_right.png": {
+          "bytes": 166080,
+          "sha256": "5c270bda8128b679d3cbb9fc04d3251afc5a3deff2ea15c77f07be179025fcf3"
+        }
+      },
+      "res": "640x360",
+      "samples": 8,
+      "views": [
+        "right",
+        "left"
+      ]
+    },
+    "GOMCID4505": {
+      "dir": "tests/render-baselines/GOMCID4505",
+      "engine": "EEVEE",
+      "files": {
+        "GOMCID4505_left.png": {
+          "bytes": 156304,
+          "sha256": "d6ed804d3f53452bcc8438e93abbfc9c28254c39da657dfd89785e0811d12acb"
+        },
+        "GOMCID4505_right.png": {
+          "bytes": 157952,
+          "sha256": "9f1e992384ad92f501549b63dee32e02f6da496ab1312808759a654ed063ef24"
+        }
+      },
+      "res": "640x360",
+      "samples": 8,
+      "views": [
+        "right",
+        "left"
+      ]
+    },
+    "GOMP36PH": {
+      "dir": "tests/render-baselines/GOMP36PH",
+      "engine": "EEVEE",
+      "files": {
+        "GOMP36PH_left.png": {
+          "bytes": 168264,
+          "sha256": "6fad7d872350068b6ac63e9f507ae6af7d41008a39cf817717e38a510d3230e7"
+        },
+        "GOMP36PH_right.png": {
+          "bytes": 167793,
+          "sha256": "37f09f608e6bfd14adfb17672c25c42f3df4e1d2f1f4691adc767cf6446e6a1f"
+        }
+      },
+      "res": "640x360",
+      "samples": 8,
+      "views": [
+        "right",
+        "left"
+      ]
+    },
+    "GOMP36PHBikeCoach": {
+      "dir": "tests/render-baselines/GOMP36PHBikeCoach",
+      "engine": "EEVEE",
+      "files": {
+        "GOMP36PHBikeCoach_left.png": {
+          "bytes": 156494,
+          "sha256": "d0d361459097f728dc8419f86658f9dc4bcaf16e063a051427a544c315f60201"
+        },
+        "GOMP36PHBikeCoach_right.png": {
+          "bytes": 156729,
+          "sha256": "159e84c9da6bc70418f0ad30b35e78941652637b033e31dcdc486cbfc24da0f7"
+        }
+      },
+      "res": "640x360",
+      "samples": 8,
+      "views": [
+        "right",
+        "left"
+      ]
+    },
+    "GOMP36PHCab": {
+      "dir": "tests/render-baselines/GOMP36PHCab",
+      "engine": "EEVEE",
+      "files": {
+        "GOMP36PHCab_left.png": {
+          "bytes": 156992,
+          "sha256": "dbff0bca182e47f76d7f9466f45e9d8030d98b2e7d21a5e380a30e4920df0853"
+        },
+        "GOMP36PHCab_right.png": {
+          "bytes": 157258,
+          "sha256": "bc33149227447744cf9b40a6ec15fd2fbc39b2f48c53c559d0f3c3f5a165a101"
+        }
+      },
+      "res": "640x360",
+      "samples": 8,
+      "views": [
+        "right",
+        "left"
+      ]
+    },
+    "GOMP36PHCoach": {
+      "dir": "tests/render-baselines/GOMP36PHCoach",
+      "engine": "EEVEE",
+      "files": {
+        "GOMP36PHCoach_left.png": {
+          "bytes": 156140,
+          "sha256": "d328e9e88d64650952e23c47e4d37217bb359064ab2356e6f59d5500936d2e5e"
+        },
+        "GOMP36PHCoach_right.png": {
+          "bytes": 156425,
+          "sha256": "fb8ab06f85282d29638faa4322626bb0e3cd02f4097d16960c49a5737fad4699"
+        }
+      },
+      "res": "640x360",
+      "samples": 8,
+      "views": [
+        "right",
+        "left"
+      ]
+    },
+    "GO_MP36PH": {
+      "dir": "tests/render-baselines/GO_MP36PH",
+      "engine": "EEVEE",
+      "files": {
+        "GO_MP36PH_left.png": {
+          "bytes": 159682,
+          "sha256": "f68adde94aaf054b1b4d7009501b8cbd4023342e938a3b00e36f9f4da57b0013"
+        },
+        "GO_MP36PH_right.png": {
+          "bytes": 161442,
+          "sha256": "bbf929a27ea637a55d506bebe242370eeda9734fa41262deaf39e878587094d5"
+        }
+      },
+      "res": "640x360",
+      "samples": 8,
+      "views": [
+        "right",
+        "left"
+      ]
+    },
+    "MP36TestCar": {
+      "dir": "tests/render-baselines/MP36TestCar",
+      "engine": "EEVEE",
+      "files": {
+        "MP36TestCar_left.png": {
+          "bytes": 159893,
+          "sha256": "4de02fc1dee39569ca3e1f1feebd68d83fe92f4a583f4eab9eb735cf1d16c06e"
+        },
+        "MP36TestCar_right.png": {
+          "bytes": 161933,
+          "sha256": "6f01dd2087dd9efee1dd5139b6f7565e395f8629ab0fbd5ac0346f854a52b505"
+        }
+      },
+      "res": "640x360",
+      "samples": 8,
+      "views": [
+        "right",
+        "left"
+      ]
+    },
+    "TTCNovaLFS": {
+      "dir": "tests/render-baselines/TTCNovaLFS",
+      "engine": "EEVEE",
+      "files": {
+        "TTCNovaLFS_left.png": {
+          "bytes": 153893,
+          "sha256": "0275f81d28755d02148cfa8c18e2d5a35a4a35c80473b1feafcfc80e3c49ad43"
+        },
+        "TTCNovaLFS_right.png": {
+          "bytes": 152281,
+          "sha256": "c8513e73508e0e3de4ca649fbd4ad5993d76ace32f51d9a143383cd2e7dcac66"
+        }
+      },
+      "res": "640x360",
+      "samples": 8,
+      "views": [
+        "right",
+        "left"
+      ]
+    },
+    "TTCOrionVII": {
+      "dir": "tests/render-baselines/TTCOrionVII",
+      "engine": "EEVEE",
+      "files": {
+        "TTCOrionVII_left.png": {
+          "bytes": 156189,
+          "sha256": "1df50b82201e3eeb8a891ffc2a395c35ac752e169afa177db66eea135f018713"
+        },
+        "TTCOrionVII_right.png": {
+          "bytes": 156069,
+          "sha256": "e0b460783116167ce326be47605f8c21a6525c7aa8451f3a89c2617381cfbb0b"
+        }
+      },
+      "res": "640x360",
+      "samples": 8,
+      "views": [
+        "right",
+        "left"
+      ]
+    },
+    "TTCT1Subway": {
+      "dir": "tests/render-baselines/TTCT1Subway",
+      "engine": "EEVEE",
+      "files": {
+        "TTCT1Subway_left.png": {
+          "bytes": 168524,
+          "sha256": "376bfcd2b6210458299e8f203ef555debd045e401e615d54d0366b4d6ef530ba"
+        },
+        "TTCT1Subway_right.png": {
+          "bytes": 167860,
+          "sha256": "e18f4af306196fe1a321177c61201d46c922ef9cf100a41be11e77517c6df87c"
+        }
+      },
+      "res": "640x360",
+      "samples": 8,
+      "views": [
+        "right",
+        "left"
+      ]
+    },
+    "TTCT1SubwayCar": {
+      "dir": "tests/render-baselines/TTCT1SubwayCar",
+      "engine": "EEVEE",
+      "files": {
+        "TTCT1SubwayCar_left.png": {
+          "bytes": 168524,
+          "sha256": "376bfcd2b6210458299e8f203ef555debd045e401e615d54d0366b4d6ef530ba"
+        },
+        "TTCT1SubwayCar_right.png": {
+          "bytes": 167860,
+          "sha256": "e18f4af306196fe1a321177c61201d46c922ef9cf100a41be11e77517c6df87c"
+        }
+      },
+      "res": "640x360",
+      "samples": 8,
+      "views": [
+        "right",
+        "left"
+      ]
+    }
+  }
+}

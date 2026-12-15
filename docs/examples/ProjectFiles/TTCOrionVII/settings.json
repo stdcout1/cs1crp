@@ -1,0 +1,9 @@
+{
+  "sharedAssets": {
+    "TTCOrionVII_LOD1_BaseColor.png": "TTCOrionVII_BaseColor.png",
+    "TTCOrionVII_LOD1_Normal.png": "TTCOrionVII_Normal.png",
+    "TTCOrionVII_LOD1_MaskMap.png": "TTCOrionVII_MaskMap.png",
+    "TTCOrionVII_LOD1_ControlMask.png": "TTCOrionVII_ControlMask.png",
+    "TTCOrionVII_LOD1_Emissive.png": "TTCOrionVII_Emissive.png"
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "inputs": {
+    "vehicle": {
+      "path": "GOMP36PH/GOMP36PH_000ef3b8579b491b168c6dd26fbbf50d.Prefab",
+      "cid": "c9362d5d1def20bdca3330bfac855c32",
+      "cid_sha256": "0a914618fb787fae7c420bab8b301b2361d9daa450272c9a52804b6b9c81e378",
+      "bytes": 7006,
+      "sha256": "deee0553ad4b26762c60521baf3230dd37c2792e701fc45588881cd37741350e"
+    },
+    "render_lod0": {
+      "path": "GOMP36PH/GOMP36PH Mesh_38314672eac2fc1d746b3cdd8ae5dc47.Prefab",
+      "cid": "f5341999145cec5deba3b0c61bae56de",
+      "cid_sha256": "3dd1e31e696efc23b44046d300983d4be9cd2b697f774a4d63aafce2fffa37f4",
+      "bytes": 10908,
+      "sha256": "d7781218f13b60c7fe704c432ee2b8cc3e11defa9caa1b06043de9f4a0efb1f3"
+    },
+    "geometry": {
+      "path": "GOMP36PH_50061efef1be75072875f37c8906d4d1.Geometry",
+      "cid": "5396a9ead12f47a572984ccd62234a53",
+      "cid_sha256": "983c5148d8d2f0c5c8dee78e3491a8bbd3fb5ab3caad9400637b4b45db197e01",
+      "bytes": 26216,
+      "sha256": "a4ae7c204ea518944d4ca4be7a6c3b7c313751436a6f7eec9348c0a1f2bb54ed"
+    },
+    "surface": {
+      "path": "GOMP36PH_cce1d0e049f7492f1efd4a008d76bc4d.Surface",
+      "cid": "2a8c97dcbef9d10d37e6bb77e43aac89",
+      "cid_sha256": "0fd3093ea8e0d02b9301a25baf8270e3e58e1c12a9e6b2ed3a183cda97af8623",
+      "bytes": 171,
+      "sha256": "8b8a2f97c57e4a6730b26e5a4bc4b141966c3c0966a69fbf54c0fc9114b59b91"
+    },
+    "base_color": {
+      "path": "GOMP36PH_BaseColor_dc156a2ebf145e89e172aeee0b3846b3.Texture",
+      "cid": "0e20475de5c58c610c526eca3e490277",
+      "cid_sha256": "7a74328876cdef59816bcc8c21b856cb10355c2a0b68d6faa776561d2a41f656",
+      "bytes": 1398146,
+      "sha256": "e237dd83490c5cea0f985c1dcd7d671759e22423de57eafe6b4c0f0da8b89952"
+    }
+  },
+  "surface_slots": {
+    "_BaseColorMap": "0e20475de5c58c610c526eca3e490277",
+    "_ControlMask": "33ff56008100c9026ad8829d631ae306",
+    "_MaskMap": "b251420897f110388278788f58f8ca70",
+    "_NormalMap": "665c38a0a48cc6ac4dc87bebc9c34a81"
+  },
+  "base_color": {
+    "width": 1024,
+    "height": 1024,
+    "mips": 11,
+    "format": 108,
+    "alpha_min": 254,
+    "mip0_offset": 18,
+    "mip0_bytes": 1048576,
+    "sha256_rgb": "3c205f3d7858b953f6cc12877701454e35a0667a9305c7eab401f45bef76bcb8"
+  },
+  "vertices": 2378,
+  "triangles": 1770,
+  "uv_slot": 4,
+  "declared_render_cids": [
+    "f5341999145cec5deba3b0c61bae56de",
+    "cf72a51a93610679c91d73e4c4fd1c67",
+    "8622c0d31d5f7e291cd4107152aee980"
+  ],
+  "state": {
+    "stage": "deployed-basecolor-cpu-v1",
+    "asset": "GOMP36PH",
+    "vehicle": "c9362d5d1def20bdca3330bfac855c32",
+    "lod": 0,
+    "pose": "static-bind",
+    "size": [
+      1200,
+      288
+    ]
+  },
+  "root": "C:\\Users\\dev01\\projects\\cs1crp-as62-imported-render\\experiments\\deployed-visual\\local\\family.awc1nw\\engine",
+  "meshoptimizer": "C:\\Program Files\\Blender Foundation\\Blender 5.3\\blender.shared\\meshoptimizer.dll",
+  "meshoptimizer_sha256": "25539f89943c7a86f76f4e220a563988cff44cf25400f4186f58e7704e0f6ff9",
+  "load_seconds": 0.0234,
+  "views": {
+    "right": {
+      "png": "right.png",
+      "sha256_rgb": "7aa7ac2a772d58dbd8e823f621bf89e18b5277e352befd5e2c77e0c209b97bbd",
+      "sha256_png": "4546a85f73b59618e0472099644273b434495d725058ee6e98fa6fb81d1b6d9b",
+      "covered_pixels": 243195,
+      "seconds": 0.1859
+    },
+    "left": {
+      "png": "left.png",
+      "sha256_rgb": "9dfde94c5b2488d4d8e1bd5b692c43c568fb0b6a3cf1d45b624befde01053054",
+      "sha256_png": "90213ed6121d36af18dc231856689f8807d38e8d118596d6ba983210fbbe3fa7",
+      "covered_pixels": 243195,
+      "seconds": 0.133
+    }
+  },
+  "versions": {
+    "python": "3.11.9",
+    "numpy": "2.4.6",
+    "pillow": "10.1.0",
+    "zstandard": "0.26.0"
+  },
+  "seconds": 0.3436
+}

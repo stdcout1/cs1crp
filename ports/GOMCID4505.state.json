@@ -1,0 +1,50 @@
+{
+  "asset": "GOMCID4505",
+  "preset": "ExistingPrefab",
+  "template": "Bus03",
+  "prefabType": "CarPrefab",
+  "fields": {
+    "m_MaxSpeed": 72.0,
+    "m_EnergyType": "Fuel",
+    "m_Acceleration": 1.0,
+    "m_Braking": 2.0,
+    "PublicTransport.m_TransportType": "Bus",
+    "PublicTransport.m_Purposes": "TransportLine",
+    "PublicTransport.m_PassengerCapacity": 50
+  },
+  "boneRoles": {
+    "GOMCID4505_RootBone": "None",
+    "GOMCID4505_TireFront_L": "SteeringTire",
+    "GOMCID4505_TireFront_R": "SteeringTire",
+    "GOMCID4505_TireRear1_L": "RollingTire",
+    "GOMCID4505_TireRear1_R": "RollingTire",
+    "GOMCID4505_TireRear2_L": "RollingTire",
+    "GOMCID4505_TireRear2_R": "RollingTire"
+  },
+  "source": {
+    "crp": "ddgo/mci-d4505-go.crp",
+    "recon": "out/recon/mci-d4505-go",
+    "workshop": "731693229",
+    "mainAsset": "mci-d4505-go",
+    "localeTitle": "MCI D4505 GO Bus",
+    "assetFolder": "ProjectFiles/GOMCID4505",
+    "rigSpec": "ports/GOMCID4505.rig.json",
+    "recordedAt": "2026-12-14"
+  },
+  "notes": [
+    "Why this file exists: it is the replay a re-import is repaired from. A re-import resets bone roles, stats and capacity from the template (docs/PROJECT-MAP.md section 5), which would put a 150 km/h vanilla bus behind this coach's mesh.",
+    "Source: single-deck 45 ft MCI D4505 coach in GO Transit livery, fleet 2605. Body mesh Cube_Instance (1492 v / 1534 tri); the package also ships a 114 v / 98 tri Cube.001 which is a LOD box, not a decimation of the body, so the CS2 LOD1 is decimated here instead.",
+    "m_MaxSpeed 72: CS1 VehicleInfo.m_maxSpeed = 20.0 m/s, x 3.6 = 72 km/h. Agrees with the wave default, so this is the source's own figure and not a convention.",
+    "m_Acceleration 1.0: CS1 VehicleInfo.m_acceleration = 1.0 m/s^2, transfers unchanged (same unit in both games).",
+    "m_Braking 2.0: CS1 VehicleInfo.m_braking = 2.0 m/s^2. Vanilla Bus03 ships 12; a coach does not stop like a city bus, so the source value is kept.",
+    "m_EnergyType Fuel: CS1 VehicleInfo has no electric term; the pack is a diesel coach (shader Custom/Vehicles/Vehicle/Default, no trolley geometry).",
+    "PublicTransport.m_TransportType Bus: declared rather than inherited. Bus and Train are both legal values of this field, so an inherited Bus is indistinguishable from a default in the deployed file, and a Train-typed bus never leaves the depot.",
+    "PublicTransport.m_Purposes TransportLine: REQUIRED, and the reason the clone base is Bus03 rather than a line bus. Game.Prefabs/PublicTransport.cs:21 defaults m_Purposes to TransportLine, but Bus03 overrides it to Evacuation, so a straight clone produced a 50-seat evacuation bus: TransportVehicleSelectData.cs:391 skips any prefab whose m_PurposeMask does not contain the requested purpose, so it is never picked for a bus line. Measured on the real import (asset-lab/20261214-171511/GOMCID4505-post-apply/ecs.json): PublicTransportVehicleData.m_PurposeMask was Evacuation before this field was declared. Evacuation is a real purpose -- it makes the vehicle an emergency shelter bus -- so this is a wrong-purpose bus, not a broken one.",
+    "PublicTransport.m_PassengerCapacity 50: CS1 BusAI.m_passengerCapacity = 50 for this asset, against vanilla Bus03's 80. The source is the authority: a 45 ft coach with a luggage bay does not seat 80.",
+    "boneRoles: vanilla Bus03 wires exactly this shape -- one SteeringTire per front wheel, one RollingTire per rear wheel, all children of the root, bone at the wheel's real (x, y, z). CS2's steering reads the bone's own x (Game.Rendering/ObjectInterpolateSystem.cs:3392-3419), so a tyre bone left on the centreline swings its wheel through the body on a turn.",
+    "No carriages key at all: a CarPrefab is a single body. m_Carriages exists only on MultipleUnitTrainFrontPrefab, so declaring even an empty list claims a consist this prefab cannot have.",
+    "The prefab is a clone of Bus03 (m_SizeClass Large, m_Turning, m_Stiffness and the UIObject/ActivityLocation component list are the template's and are not edited). Only the mesh, textures, the four stats, m_Purposes and the one capacity are the port's.",
+    "Component list after the real import: 4 of Bus03's 5. EffectSource is dropped -- it is not among the four that survived (measured on the same ecs.json: PublicTransport, VehicleSideEffects, UIObject, ActivityLocation). So the coach has no exhaust/smoke emitter and no m_Effects to configure; silence here is the import's behaviour and not a missing declaration.",
+    "Emissive wiring is the import default, not declared here: a single light at Purpose.DecorativeLight, intensity 5, because _Emissive.png is consumed as a baking texture by AssetImportPipeline.cs:1468 and SetupEmissiveComponent appends one SingleLightMapping. Vanilla Bus03 instead ships 10 m_MultiLights with named purposes (DaytimeRunningLight, Headlight_HighBeam/LowBeam, TurnSignalLeft/Right, RearLight, BrakeLight, ReverseLight, MarkerLights, Interior1). So the coach's headlights do not switch on separately from the markers -- one light, one purpose, no per-lamp behaviour. That is a known limitation of this port, not an oversight: splitting the lamps into a Multi Emissive needs an EmissiveID texture CS1 does not provide, so it is out of reach of a straight port."
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "_why": "T1 subway shell. Wheel axes measured from the dumped Object001.obj by island shape (65.3 cm square islands at y 0..65.3): z = -9.2088, -8.1503, +8.4365, +9.4951 m, which equals the CS1 lead-car VehicleInfoGen m_tyres z exactly. Bogie centres are therefore the axle-pair midpoints (+8.9658 / -8.6795), and the bone y is the axle height 0.3263 m (m_tyres y 0.32631, radius 0.32731, so the tyre rests on y=0). No walkway bones: the shipped CS2 metro meshes (MetroRusichMiddle/Head) carry Root + 2 TrainBogie bones and zero VehicleConnection bones, so coupling comes from m_AttachOffset and a bare connection bone would have to own a vertex to survive the importer.",
+  "prefix": "TTCT1Subway",
+  "flip_front": false,
+  "lods": [
+    {
+      "in": "scratch/t1/build/TTCT1Subway.fbx",
+      "out": "scratch/t1/build/TTCT1Subway_rig.fbx",
+      "name": "TTCT1Subway"
+    }
+  ],
+  "bogies": {
+    "BogieFront": [
+      8.9658,
+      0.3263
+    ],
+    "BogieRear": [
+      -8.6795,
+      0.3263
+    ]
+  },
+  "bogie_half_len": 0.9,
+  "bogie_max_y": 1,
+  "logo_bands": [
+    [
+      0,
+      1,
+      0.002,
+      0.111
+    ],
+    [
+      0,
+      1,
+      0.1138,
+      0.2244
+    ]
+  ],
+  "lod1": {
+    "tool": "tools/blender/vehicle_lod.py",
+    "ratio": 0.52
+  }
+}

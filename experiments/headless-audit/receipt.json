@@ -1,0 +1,254 @@
+{
+  "fixture": "GOMP36PH, compared to previously saved render-prefab geometry headers only",
+  "measuredAtEpoch": 1797289143.3442056,
+  "freshProcessMs": [
+    137.133,
+    150.139,
+    139.99,
+    137.851,
+    136.519
+  ],
+  "medianFreshProcessMs": 137.851,
+  "maxBoundErrorMetresByLod": [
+    1.9135131843484032e-06,
+    1.9135131843484032e-06,
+    1.9011840812765968e-06
+  ],
+  "controls": {
+    "emptyResult": "incomplete/duplicate LOD rows",
+    "duplicateResult": "incomplete/duplicate LOD rows",
+    "staleReceipt": "stale request/tier",
+    "lod2AsLod0": "GOMP36PH: native 580/900 != header 2378/5310",
+    "emptyFBX": {
+      "result": "rejected",
+      "exit": 1,
+      "stderrFirstLine": "System.IO.InvalidDataException: Empty model (FBXImporter.Import also rejects it).",
+      "wallMs": 101.927
+    },
+    "sameCountsShiftedBounds": "GOMP36PH: referenced-vertex bounds differ by 0.09999985322326656 m"
+  },
+  "independentHeaders": [
+    {
+      "renderPrefab": "GOMP36PH Mesh_38314672eac2fc1d746b3cdd8ae5dc47.Prefab",
+      "prefabSHA256": "d7781218f13b60c7fe704c432ee2b8cc3e11defa9caa1b06043de9f4a0efb1f3",
+      "geometryCID": "5396a9ead12f47a572984ccd62234a53",
+      "geometry": "GOMP36PH_50061efef1be75072875f37c8906d4d1.Geometry",
+      "geometrySHA256": "a4ae7c204ea518944d4ca4be7a6c3b7c313751436a6f7eec9348c0a1f2bb54ed",
+      "vertexCount": 2378,
+      "indexCount": 5310,
+      "min": [
+        -1.3960545063018799,
+        4.76837158203125e-07,
+        -9.40514850616455
+      ],
+      "max": [
+        1.3960535526275635,
+        4.194234848022461,
+        9.405150413513184
+      ]
+    },
+    {
+      "renderPrefab": "GOMP36PH_LOD1 Mesh_0747064247a10fa87dc233976183bb3a.Prefab",
+      "prefabSHA256": "af38018db90a692eaaa30c8146fb454cea21ce7fb39114994750aee20306d5c6",
+      "geometryCID": "b2686719ec2c9b553ed475ee1c43e2aa",
+      "geometry": "GOMP36PH_LOD1_755642d4e550aa3fd2a916218fa336c0.Geometry",
+      "geometrySHA256": "8f8fea2ff80431f5a3712f842392de17fc4b1510778919e4e7b077d99e91a46b",
+      "vertexCount": 1197,
+      "indexCount": 1857,
+      "min": [
+        -1.503815770149231,
+        4.76837158203125e-07,
+        -9.40514850616455
+      ],
+      "max": [
+        1.5038174390792847,
+        4.238977909088135,
+        9.405150413513184
+      ]
+    },
+    {
+      "renderPrefab": "GOMP36PH_LOD2 Mesh_eea9caaa15ca9619e6e09043c721955c.Prefab",
+      "prefabSHA256": "cafe86434b3abe77c91c21e99d69bb5c29c88f6fbb43671299da221953fd7af0",
+      "geometryCID": "0aa4c3e7214dad8cc7b1e6e029e47d3d",
+      "geometry": "GOMP36PH_LOD2_27df2e64953be5a7aa9d8cadd37e68a9.Geometry",
+      "geometrySHA256": "498713c0ac54109cc0267b2e88d0b0a2953efbb8099eec5998c3a0a1e7cb0897",
+      "vertexCount": 580,
+      "indexCount": 900,
+      "min": [
+        -1.503815770149231,
+        4.76837158203125e-07,
+        -9.40514850616455
+      ],
+      "max": [
+        1.5038174390792847,
+        4.238977909088135,
+        9.405146598815918
+      ]
+    }
+  ],
+  "lastProbe": {
+    "tier": "retail-native-fbx-decode-only",
+    "requestId": "11a78faa-7e61-4bc0-b32b-88c50e996561",
+    "libs": {
+      "Game.dll": "7e90cbafeccca140f70e91fd7f57c5c4bda5c1a7797187eb01bc05f6593b2760",
+      "Colossal.Core.dll": "566f5dfdf0f99c670c40e1db3c303074fa080c49116d26e7134ca084b79f35ba",
+      "Colossal.AssetPipeline.dll": "2e7ed9ffc6ecdfd41144880e79e0c3d2d7744aa96a80d88331371672eca61a36",
+      "Colossal.AssetPipeline.Native.dll": "9a4c7d93d12faec5e2f2fc45d5ede0aeed0d58c4b8e7b07238ce3188476fae77",
+      "PipelinePlugin.dll": "a5393b364aeacff6d34f596e02fe230801846ae5c984177d4d16a86ed51e1a84"
+    },
+    "runtime": {
+      "host": ".NET 9.0.7",
+      "pluginLoaded": true,
+      "gameAssemblyLoaded": false,
+      "watchedModules": [
+        "UnityPlayer.dll",
+        "d3d11.dll",
+        "d3d12.dll",
+        "dxgi.dll",
+        "vulkan-1.dll",
+        "opengl32.dll"
+      ],
+      "graphicsModulesAtSample": []
+    },
+    "rows": [
+      {
+        "file": "GOMP36PH.fbx",
+        "sourceSHA256": "f1458ec5c54e9533f88b20a09b54442182edd59fad35ed6d94455c261db371f0",
+        "bytes": 91116,
+        "decodeMilliseconds": 7.1491,
+        "meshes": [
+          {
+            "name": "GOMP36PH",
+            "vertexCount": 2378,
+            "indexCount": 5310,
+            "subMeshCount": 1,
+            "triangles": 1770,
+            "bones": [
+              "GOMP36PH_RootBone",
+              "GOMP36PH_BogieFront",
+              "GOMP36PH_BogieRear",
+              "GOMP36PH_WalkwayRear"
+            ],
+            "min": [
+              -1.3960545,
+              5.2824646e-07,
+              -9.4051485
+            ],
+            "max": [
+              1.3960534,
+              4.194235,
+              9.4051485
+            ]
+          }
+        ]
+      },
+      {
+        "file": "GOMP36PH_LOD1.fbx",
+        "sourceSHA256": "e37fe6d2bd95d1be1eb2f8cc9d96fe60a55ee22a4ea2d75dc510caf2786660ff",
+        "bytes": 54140,
+        "decodeMilliseconds": 0.8396,
+        "meshes": [
+          {
+            "name": "GOMP36PH_LOD1",
+            "vertexCount": 1197,
+            "indexCount": 1857,
+            "subMeshCount": 1,
+            "triangles": 619,
+            "bones": [
+              "GOMP36PH_RootBone",
+              "GOMP36PH_BogieFront",
+              "GOMP36PH_BogieRear",
+              "GOMP36PH_WalkwayRear"
+            ],
+            "min": [
+              -1.5038158,
+              5.2891534e-07,
+              -9.4051485
+            ],
+            "max": [
+              1.5038173,
+              4.238978,
+              9.4051485
+            ]
+          }
+        ]
+      },
+      {
+        "file": "GOMP36PH_LOD2.fbx",
+        "sourceSHA256": "021a50fa00359c10987398c53496adef7e7b4011b561b50f7646644d281fd8bc",
+        "bytes": 37484,
+        "decodeMilliseconds": 0.4196,
+        "meshes": [
+          {
+            "name": "GOMP36PH_LOD2",
+            "vertexCount": 580,
+            "indexCount": 900,
+            "subMeshCount": 1,
+            "triangles": 300,
+            "bones": [
+              "GOMP36PH_RootBone",
+              "GOMP36PH_BogieFront",
+              "GOMP36PH_BogieRear",
+              "GOMP36PH_WalkwayRear"
+            ],
+            "min": [
+              -1.5038158,
+              5.2891534e-07,
+              -9.4051485
+            ],
+            "max": [
+              1.5038173,
+              4.238978,
+              9.4051485
+            ]
+          }
+        ]
+      }
+    ],
+    "options": [
+      {
+        "argv": [
+          "--disableModding",
+          "--disableCodeModding-"
+        ],
+        "disableModding": true,
+        "disableCodeModding": false,
+        "disablePDXSDK": false
+      },
+      {
+        "argv": [
+          "--disableModding"
+        ],
+        "disableModding": true,
+        "disableCodeModding": true,
+        "disablePDXSDK": false
+      },
+      {
+        "argv": [
+          "--disableCodeModding-",
+          "--disableModding"
+        ],
+        "disableModding": true,
+        "disableCodeModding": true,
+        "disablePDXSDK": false
+      },
+      {
+        "argv": [
+          "--disableModding",
+          "--disableCodeModding=false"
+        ],
+        "disableModding": true,
+        "disableCodeModding": true,
+        "disablePDXSDK": false
+      },
+      {
+        "argv": [
+          "--disablePdxSdk"
+        ],
+        "disableModding": false,
+        "disableCodeModding": false,
+        "disablePDXSDK": true
+      }
+    ]
+  }
+}

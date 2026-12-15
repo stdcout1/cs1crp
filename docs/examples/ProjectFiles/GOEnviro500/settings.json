@@ -1,0 +1,8 @@
+{
+  "sharedAssets": {
+    "GOEnviro500_LOD1_BaseColor.png": "GOEnviro500_BaseColor.png",
+    "GOEnviro500_LOD1_ControlMask.png": "GOEnviro500_ControlMask.png",
+    "GOEnviro500_LOD1_MaskMap.png": "GOEnviro500_MaskMap.png",
+    "GOEnviro500_LOD1_Normal.png": "GOEnviro500_Normal.png"
+  }
+}

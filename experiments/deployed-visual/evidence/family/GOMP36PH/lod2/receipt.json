@@ -1,0 +1,108 @@
+{
+  "inputs": {
+    "vehicle": {
+      "path": "GOMP36PH/GOMP36PH_000ef3b8579b491b168c6dd26fbbf50d.Prefab",
+      "cid": "c9362d5d1def20bdca3330bfac855c32",
+      "cid_sha256": "0a914618fb787fae7c420bab8b301b2361d9daa450272c9a52804b6b9c81e378",
+      "bytes": 7006,
+      "sha256": "deee0553ad4b26762c60521baf3230dd37c2792e701fc45588881cd37741350e"
+    },
+    "render_lod0": {
+      "path": "GOMP36PH/GOMP36PH Mesh_38314672eac2fc1d746b3cdd8ae5dc47.Prefab",
+      "cid": "f5341999145cec5deba3b0c61bae56de",
+      "cid_sha256": "3dd1e31e696efc23b44046d300983d4be9cd2b697f774a4d63aafce2fffa37f4",
+      "bytes": 10908,
+      "sha256": "d7781218f13b60c7fe704c432ee2b8cc3e11defa9caa1b06043de9f4a0efb1f3"
+    },
+    "render_lod2": {
+      "path": "GOMP36PH/GOMP36PH_LOD2 Mesh_eea9caaa15ca9619e6e09043c721955c.Prefab",
+      "cid": "8622c0d31d5f7e291cd4107152aee980",
+      "cid_sha256": "8bdea3beb51635c21557766b96bd8495c43a571e2074bf2fb781aac607da8d9e",
+      "bytes": 10252,
+      "sha256": "cafe86434b3abe77c91c21e99d69bb5c29c88f6fbb43671299da221953fd7af0"
+    },
+    "geometry": {
+      "path": "GOMP36PH_LOD2_27df2e64953be5a7aa9d8cadd37e68a9.Geometry",
+      "cid": "0aa4c3e7214dad8cc7b1e6e029e47d3d",
+      "cid_sha256": "635b36f45d2e1db6def70ab648cb369e2ba54331954a4ca9dc1469635b4e4f11",
+      "bytes": 8384,
+      "sha256": "498713c0ac54109cc0267b2e88d0b0a2953efbb8099eec5998c3a0a1e7cb0897"
+    },
+    "surface": {
+      "path": "GOMP36PH_LOD2_a347bcdb78720df55007146220f09e57.Surface",
+      "cid": "1465c45462729a6e99efc316fbed972e",
+      "cid_sha256": "8252f9396be6205e5bfae45590d5077c13bd4457abbe86cfd440bfdaa9419103",
+      "bytes": 171,
+      "sha256": "3513ead17ef88483a3fd03900c3cc0faaf8a6e19a7d5052f5899f8387de2808b"
+    },
+    "base_color": {
+      "path": "GOMP36PH_BaseColor_dc156a2ebf145e89e172aeee0b3846b3.Texture",
+      "cid": "0e20475de5c58c610c526eca3e490277",
+      "cid_sha256": "7a74328876cdef59816bcc8c21b856cb10355c2a0b68d6faa776561d2a41f656",
+      "bytes": 1398146,
+      "sha256": "e237dd83490c5cea0f985c1dcd7d671759e22423de57eafe6b4c0f0da8b89952"
+    }
+  },
+  "surface_slots": {
+    "_ControlMask": "33ff56008100c9026ad8829d631ae306",
+    "_BaseColorMap": "0e20475de5c58c610c526eca3e490277",
+    "_MaskMap": "b251420897f110388278788f58f8ca70",
+    "_NormalMap": "665c38a0a48cc6ac4dc87bebc9c34a81"
+  },
+  "base_color": {
+    "width": 1024,
+    "height": 1024,
+    "mips": 11,
+    "format": 108,
+    "alpha_min": 254,
+    "mip0_offset": 18,
+    "mip0_bytes": 1048576,
+    "sha256_rgb": "3c205f3d7858b953f6cc12877701454e35a0667a9305c7eab401f45bef76bcb8"
+  },
+  "vertices": 580,
+  "triangles": 300,
+  "uv_slot": 4,
+  "declared_render_cids": [
+    "f5341999145cec5deba3b0c61bae56de",
+    "cf72a51a93610679c91d73e4c4fd1c67",
+    "8622c0d31d5f7e291cd4107152aee980"
+  ],
+  "state": {
+    "stage": "deployed-basecolor-cpu-v1",
+    "asset": "GOMP36PH",
+    "vehicle": "c9362d5d1def20bdca3330bfac855c32",
+    "lod": 2,
+    "pose": "static-bind",
+    "size": [
+      1200,
+      288
+    ]
+  },
+  "root": "C:\\Users\\dev01\\projects\\cs1crp-as62-imported-render\\experiments\\deployed-visual\\local\\family.awc1nw\\engine",
+  "meshoptimizer": "C:\\Program Files\\Blender Foundation\\Blender 5.3\\blender.shared\\meshoptimizer.dll",
+  "meshoptimizer_sha256": "25539f89943c7a86f76f4e220a563988cff44cf25400f4186f58e7704e0f6ff9",
+  "load_seconds": 0.0219,
+  "views": {
+    "right": {
+      "png": "right.png",
+      "sha256_rgb": "d89837319aa4d6c406fb3eabdf8d1e1c9af03fdf379980358a9728016059bed7",
+      "sha256_png": "13a0249a7397f3937fce02fdfa7aa82d1370adc2379ce9fa373cc84e9a612fd1",
+      "covered_pixels": 234577,
+      "seconds": 0.1156
+    },
+    "left": {
+      "png": "left.png",
+      "sha256_rgb": "d3a6e5d68b27c9f19027275e0df1cb3e93ddf2b3971eb0a2ef9e9e6ed71fb658",
+      "sha256_png": "d292972204a8abd3e89a5326f413b154f82570f49f5e89014485e9125426f7f1",
+      "covered_pixels": 234577,
+      "seconds": 0.1023
+    }
+  },
+  "versions": {
+    "python": "3.11.9",
+    "numpy": "2.4.6",
+    "pillow": "10.1.0",
+    "zstandard": "0.26.0"
+  },
+  "seconds": 0.2418
+}

@@ -1,0 +1,140 @@
+{
+ "subject": "TTCT1SubwayCar",
+ "ok": true,
+ "errors": 0,
+ "warnings": 0,
+ "findings": [
+  {
+   "level": "INFO",
+   "code": "live.no_consist",
+   "message": "TTCT1SubwayCar is a train car: a car has no VehicleCarriageElement buffer (it carries TrainCarriageData instead), and none is expected. The consist checks do not apply."
+  }
+ ],
+ "facts": {
+  "assetPrefab": "TTCT1SubwayCar_0c60e3e5cd8801778f115c4d252f64e1.Prefab",
+  "prefabType": "Game.Prefabs.MultipleUnitTrainCarPrefab",
+  "fields": {
+   "m_TrackType": 4,
+   "m_EnergyType": 2,
+   "m_MaxSpeed": 72.0,
+   "m_Acceleration": 1.0,
+   "m_Braking": 2.0,
+   "m_Turning": [
+    90.0,
+    10.0
+   ],
+   "m_BogieOffset": [
+    0.0,
+    0.0
+   ],
+   "m_AttachOffset": [
+    0.075,
+    0.075
+   ],
+   "PublicTransport.m_TransportType": 8,
+   "PublicTransport.m_PassengerCapacity": 66.0,
+   "PublicTransport.m_MaintenanceRange": 850.0,
+   "PublicTransport.m_Purposes": 1
+  },
+  "consistency": {
+   "m_TrackType": 4.0,
+   "m_TransportType": 8,
+   "components": [
+    "ActivityLocation",
+    "MultipleUnitTrainCarPrefab",
+    "ObjectMeshInfo",
+    "PublicTransport",
+    "UIObject",
+    "VehicleSideEffects"
+   ]
+  },
+  "bones": {
+   "LOD0": {
+    "TTCT1SubwayCar_RootBone": 0,
+    "TTCT1SubwayCar_BogieFront": 15,
+    "TTCT1SubwayCar_BogieRear": 15
+   },
+   "LOD1": {
+    "TTCT1SubwayCar_RootBone": 0,
+    "TTCT1SubwayCar_BogieFront": 15,
+    "TTCT1SubwayCar_BogieRear": 15
+   }
+  },
+  "lodEntries": 1,
+  "geometry": {
+   "LOD0": {
+    "fbxTris": 2653,
+    "fbxVerts": 3834,
+    "m_IndexCount": 7959.0,
+    "m_VertexCount": 3916.0,
+    "bounds": {
+     "prefab": [
+      -1.41450083,
+      -7.15255737e-07,
+      -10.6243315,
+      1.41450083,
+      3.28612447,
+      10.6243315
+     ],
+     "fbx_m": [
+      -1.4145008850097656,
+      -6.952485273359343e-07,
+      -10.6243310546875,
+      1.4145008850097656,
+      3.286124572753906,
+      10.6243310546875
+     ]
+    }
+   },
+   "LOD1": {
+    "fbxTris": 1379,
+    "fbxVerts": 2183,
+    "m_IndexCount": 4137.0,
+    "m_VertexCount": 2253.0,
+    "bounds": {
+     "prefab": [
+      -1.41450083,
+      -7.15255737e-07,
+      -10.6243315,
+      1.41450083,
+      3.28612447,
+      10.62433
+     ],
+     "fbx_m": [
+      -1.4145008850097656,
+      -6.952485273359343e-07,
+      -10.6243310546875,
+      1.4145008850097656,
+      3.286124572753906,
+      10.6243310546875
+     ]
+    }
+   }
+  },
+  "boundMesh": "TTCT1SubwayCar Mesh_ff694f8317be77a8b9b81dd4a7ec59b7.Prefab",
+  "carriages": {
+   "declaredLength": null,
+   "entries": 0,
+   "stateDeclared": null
+  },
+  "live": {
+   "entity": 22733,
+   "derived": {
+    "TrainData.m_MaxSpeed": 20,
+    "TrainData.m_EnergyType": "Electricity",
+    "TrainData.m_Acceleration": 1,
+    "TrainData.m_Braking": 2,
+    "PublicTransportVehicleData": {
+     "m_TransportType": "Subway",
+     "m_PassengerCapacity": 66,
+     "m_PurposeMask": "TransportLine",
+     "m_MaintenanceRange": 850000
+    },
+    "transportType": "Subway",
+    "purposeMask": "TransportLine"
+   },
+   "ecsCount": 0,
+   "trainEngineCount": {}
+  }
+ }
+}

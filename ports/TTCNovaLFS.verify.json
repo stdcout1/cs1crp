@@ -1,0 +1,122 @@
+{
+ "subject": "TTCNovaLFS",
+ "ok": true,
+ "errors": 0,
+ "warnings": 0,
+ "findings": [
+  {
+   "level": "INFO",
+   "code": "live.no_consist",
+   "message": "TTCNovaLFS is a road vehicle: no VehicleCarriageElement buffer is expected, and none was found. The carriage checks do not apply."
+  }
+ ],
+ "facts": {
+  "assetPrefab": "TTCNovaLFS_5a7dd316dee63dc6c4fc20f1a2d6b29f.Prefab",
+  "prefabType": "Game.Prefabs.CarPrefab",
+  "fields": {
+   "m_MaxSpeed": 72.0,
+   "m_Acceleration": 1.0,
+   "m_Braking": 2.0,
+   "m_EnergyType": 1,
+   "PublicTransport.m_TransportType": 0,
+   "PublicTransport.m_PassengerCapacity": 120.0,
+   "PublicTransport.m_Purposes": 1
+  },
+  "bones": {
+   "LOD0": {
+    "TTCNovaLFS_RootBone": 0,
+    "TTCNovaLFS_TireFront_R": 5,
+    "TTCNovaLFS_TireFront_L": 5,
+    "TTCNovaLFS_TireMid_R": 4,
+    "TTCNovaLFS_TireMid_L": 4,
+    "TTCNovaLFS_TireRear_R": 4,
+    "TTCNovaLFS_TireRear_L": 4
+   },
+   "LOD1": {
+    "TTCNovaLFS_RootBone": 0,
+    "TTCNovaLFS_TireFront_R": 5,
+    "TTCNovaLFS_TireFront_L": 5,
+    "TTCNovaLFS_TireMid_R": 4,
+    "TTCNovaLFS_TireMid_L": 4,
+    "TTCNovaLFS_TireRear_R": 4,
+    "TTCNovaLFS_TireRear_L": 4
+   }
+  },
+  "lodEntries": 1,
+  "geometry": {
+   "LOD0": {
+    "fbxTris": 4576,
+    "fbxVerts": 5834,
+    "m_IndexCount": 13728.0,
+    "m_VertexCount": 6115.0,
+    "bounds": {
+     "prefab": [
+      -1.29218709,
+      -2.38418579e-07,
+      -9.299964,
+      1.29218709,
+      3.249527,
+      9.29997349
+     ],
+     "fbx_m": [
+      -1.2921870422363282,
+      -2.7677930120262317e-07,
+      -9.299963989257812,
+      1.2921870422363282,
+      3.2495266723632814,
+      9.29997314453125
+     ]
+    }
+   },
+   "LOD1": {
+    "fbxTris": 2745,
+    "fbxVerts": 4069,
+    "m_IndexCount": 8235.0,
+    "m_VertexCount": 4821.0,
+    "bounds": {
+     "prefab": [
+      -1.29218709,
+      -2.38418579e-07,
+      -9.299964,
+      1.29218709,
+      3.249527,
+      9.29997349
+     ],
+     "fbx_m": [
+      -1.2921870422363282,
+      -2.7677930120262317e-07,
+      -9.299963989257812,
+      1.2921870422363282,
+      3.2495266723632814,
+      9.29997314453125
+     ]
+    }
+   }
+  },
+  "boundMesh": "TTCNovaLFS Mesh_fcefa0ff5046b595e3657e9afbb8803b.Prefab",
+  "carriages": {
+   "declaredLength": null,
+   "entries": 0,
+   "stateDeclared": null
+  },
+  "live": {
+   "entity": 22734,
+   "derived": {
+    "CarData.m_MaxSpeed": 20,
+    "CarData.m_EnergyType": "Fuel",
+    "CarData.m_Acceleration": 1,
+    "CarData.m_Braking": 2,
+    "PublicTransportVehicleData": {
+     "m_TransportType": "Bus",
+     "m_PassengerCapacity": 120,
+     "m_PurposeMask": "TransportLine",
+     "m_MaintenanceRange": 200000
+    },
+    "transportType": "Bus",
+    "purposeMask": "TransportLine"
+   },
+   "ecsCount": 0,
+   "trainEngineCount": {}
+  }
+ }
+}

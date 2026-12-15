@@ -1,0 +1,80 @@
+{
+ "ok": true,
+ "problems": [],
+ "facts": {
+  "meshes": [
+   "GOMP36PH Mesh",
+   "GOMP36PH_LOD1 Mesh",
+   "GOMP36PH_LOD2 Mesh"
+  ],
+  "GOMP36PH Mesh.lodMeshEntries": [
+   {
+    "m_IndexCount": 1857,
+    "m_VertexCount": 1197,
+    "m_MeshCount": 1,
+    "m_IsImpostor": false,
+    "m_SurfaceArea": 316.828217
+   },
+   {
+    "m_IndexCount": 900,
+    "m_VertexCount": 580,
+    "m_MeshCount": 1,
+    "m_IsImpostor": false,
+    "m_SurfaceArea": 297.301666
+   }
+  ],
+  "GOMP36PH_LOD1 Mesh.lodMeshEntries": [],
+  "GOMP36PH_LOD2 Mesh.lodMeshEntries": [],
+  "GOMP36PH_LOD2 Mesh.m_IndexCount": 900,
+  "GOMP36PH Mesh.boneRoles": {
+   "GOMP36PH_RootBone": "None",
+   "GOMP36PH_BogieFront": "TrainBogie",
+   "GOMP36PH_BogieRear": "TrainBogie",
+   "GOMP36PH_WalkwayRear": "VehicleConnection"
+  },
+  "GOMP36PH_LOD1 Mesh.boneRoles": {
+   "GOMP36PH_RootBone": "None",
+   "GOMP36PH_BogieFront": "TrainBogie",
+   "GOMP36PH_BogieRear": "TrainBogie",
+   "GOMP36PH_WalkwayRear": "VehicleConnection"
+  },
+  "GOMP36PH_LOD2 Mesh.boneRoles": {
+   "GOMP36PH_RootBone": "None",
+   "GOMP36PH_BogieFront": "TrainBogie",
+   "GOMP36PH_BogieRear": "TrainBogie",
+   "GOMP36PH_WalkwayRear": "VehicleConnection"
+  },
+  "stats": {
+   "m_MaxSpeed": 86.4,
+   "m_EnergyType": "Fuel",
+   "m_Acceleration": 1,
+   "m_Braking": 2
+  },
+  "m_AddReversedEndCarriage": false,
+  "carriageRefsOnDisk": 2,
+  "ecsCarriageElements": [
+   {
+    "m_Prefab": {
+     "Index": 22725,
+     "Version": 1
+    },
+    "m_Count": {
+     "x": 6,
+     "y": 6
+    },
+    "m_Direction": "Random"
+   },
+   {
+    "m_Prefab": {
+     "Index": 22687,
+     "Version": 1
+    },
+    "m_Count": {
+     "x": 1,
+     "y": 1
+    },
+    "m_Direction": "Random"
+   }
+  ]
+ }
+}

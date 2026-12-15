@@ -1,0 +1,42 @@
+{
+  "_why": "The T1 middle car. The package ships ONE shell: Object001 (== Object001TTCT1SubwayTrain_52cee9a7, identity) and Object001TTCT1SubwayTrain which is exactly that shell rotated 180 deg about Y. CS1 uses the lead geometry for both the lead car and Trailer1, and the ry180 copy for Trailer0, so the car prefab ships the same shell as the front with the same bogie geometry. Wheel axes measured from island shape: z = -9.2088, -8.1503, +8.4365, +9.4951 m, equal to the lead car's own VehicleInfoGen m_tyres; bogie centres are the axle-pair midpoints. No walkway bones, for the same reason as the front: MetroRusichMiddle/SubwayCar01 ship Root + 2 TrainBogie bones and zero VehicleConnection bones.",
+  "prefix": "TTCT1SubwayCar",
+  "flip_front": false,
+  "lods": [
+    {
+      "in": "scratch/t1/build/TTCT1Subway.fbx",
+      "out": "scratch/t1/build/TTCT1SubwayCar_rig.fbx",
+      "name": "TTCT1SubwayCar"
+    }
+  ],
+  "bogies": {
+    "BogieFront": [
+      8.9658,
+      0.3263
+    ],
+    "BogieRear": [
+      -8.6795,
+      0.3263
+    ]
+  },
+  "bogie_half_len": 0.9,
+  "bogie_max_y": 1,
+  "logo_bands": [
+    [
+      0,
+      1,
+      0.002,
+      0.111
+    ],
+    [
+      0,
+      1,
+      0.1138,
+      0.2244
+    ]
+  ],
+  "lod1": {
+    "tool": "tools/blender/vehicle_lod.py",
+    "ratio": 0.52
+  }
+}

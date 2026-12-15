@@ -1,0 +1,42 @@
+{
+ "prefix": "GO_MP36PH",
+ "flip_front": true,
+ "lods": [
+  {
+   "in": "C:/Users/dev01/projects/cs1crp/scratch/orig/MP36TestCar.fbx",
+   "out": "C:/Users/dev01/projects/cs1crp/ProjectFiles/GO_MP36PH/GO_MP36PH.fbx",
+   "name": "GO_MP36PH"
+  },
+  {
+   "in": "C:/Users/dev01/projects/cs1crp/scratch/orig/MP36TestCar_LOD1.fbx",
+   "out": "C:/Users/dev01/projects/cs1crp/ProjectFiles/GO_MP36PH/GO_MP36PH_LOD1.fbx",
+   "name": "GO_MP36PH_LOD1"
+  }
+ ],
+ "bogies": {
+  "BogieFront": [
+   5.8,
+   0.48
+  ],
+  "BogieRear": [
+   -5.76,
+   0.48
+  ]
+ },
+ "bogie_half_len": 2.0,
+ "bogie_max_y": 1.4,
+ "walkways": {
+  "WalkwayRear": [
+   -9.405,
+   1.9
+  ]
+ },
+ "logo_islands": [
+  [
+   0.223,
+   0.9864,
+   0.1593,
+   0.3188
+  ]
+ ]
+}

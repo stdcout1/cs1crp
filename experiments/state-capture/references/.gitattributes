@@ -1,0 +1,3 @@
+# Content-addressed files are exact producer bytes, including the receipt's CRLF.
+[0-9a-f]*.json -text -diff
+*.png binary

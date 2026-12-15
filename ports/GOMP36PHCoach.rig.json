@@ -1,0 +1,47 @@
+{
+ "bogie_half_len": 2.0,
+ "bogie_max_y": 1.4,
+ "bogies": {
+  "BogieFront": [
+   9.09,
+   0.45
+  ],
+  "BogieRear": [
+   -9.07,
+   0.45
+  ]
+ },
+ "walkways": {
+  "WalkwayFront": [
+   12.24,
+   2.15
+  ],
+  "WalkwayRear": [
+   -12.24,
+   2.15
+  ]
+ },
+ "walkway_reach": 0.3,
+ "flip_front": true,
+ "prefix": "GOMP36PHCoach",
+ "logo_islands": [
+  [
+   0.1815,
+   0.6608,
+   0.0923,
+   0.1826
+  ]
+ ],
+ "lods": [
+  {
+   "in": "C:/Users/dev01/projects/cs1crp/scratch/coaches/GOMP36PHCoach/conformed/lod0.fbx",
+   "out": "C:/Users/dev01/projects/cs1crp/ProjectFiles/GOMP36PHCoach/GOMP36PHCoach.fbx",
+   "name": "GOMP36PHCoach"
+  },
+  {
+   "in": "C:/Users/dev01/projects/cs1crp/scratch/coaches/GOMP36PHCoach/conformed/lod1.fbx",
+   "out": "C:/Users/dev01/projects/cs1crp/ProjectFiles/GOMP36PHCoach/GOMP36PHCoach_LOD1.fbx",
+   "name": "GOMP36PHCoach_LOD1"
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+  "asset": "TTCT1Subway",
+  "preset": "ExistingPrefab",
+  "template": "SubwayEngine01",
+  "prefabType": "MultipleUnitTrainFrontPrefab",
+  "fields": {
+    "m_TrackType": "Subway",
+    "m_EnergyType": "Electricity",
+    "m_MaxSpeed": 72,
+    "m_Acceleration": 1,
+    "m_Braking": 2,
+    "m_Turning": {
+      "x": 90,
+      "y": 10
+    },
+    "m_BogieOffset": {
+      "x": 0,
+      "y": 0
+    },
+    "m_AttachOffset": {
+      "x": 0,
+      "y": 0
+    },
+    "m_MinMultipleUnitCount": 1,
+    "m_MaxMultipleUnitCount": 1,
+    "m_AddReversedEndCarriage": false,
+    "PublicTransport.m_TransportType": "Subway",
+    "PublicTransport.m_PassengerCapacity": 66,
+    "PublicTransport.m_MaintenanceRange": 850,
+    "PublicTransport.m_Purposes": "TransportLine"
+  },
+  "boneRoles": {
+    "TTCT1Subway_RootBone": "None",
+    "TTCT1Subway_BogieFront": "TrainBogie",
+    "TTCT1Subway_BogieRear": "TrainBogie"
+  },
+  "carriages": [
+    {
+      "m_Carriage": "TTCT1SubwayCar",
+      "m_MinCount": 1,
+      "m_MaxCount": 1,
+      "m_Direction": "Reversed"
+    },
+    {
+      "m_Carriage": "TTCT1SubwayCar",
+      "m_MinCount": 1,
+      "m_MaxCount": 1,
+      "m_Direction": "Default"
+    },
+    {
+      "m_Carriage": "TTCT1SubwayCar",
+      "m_MinCount": 1,
+      "m_MaxCount": 1,
+      "m_Direction": "Reversed"
+    },
+    {
+      "m_Carriage": "TTCT1SubwayCar",
+      "m_MinCount": 1,
+      "m_MaxCount": 1,
+      "m_Direction": "Default"
+    },
+    {
+      "m_Carriage": "TTCT1SubwayCar",
+      "m_MinCount": 1,
+      "m_MaxCount": 1,
+      "m_Direction": "Reversed"
+    }
+  ],
+  "source": {
+    "package": "TTCT1SubwayTrain (CS1 workshop 1099852581), dumped at out/recon/TTCT1SubwayTrain",
+    "leadMesh": "Object001.obj",
+    "lod1Mesh": "6c2d39f17f18fb901089d9eb5785ead1.obj",
+    "assetFolder": "ProjectFiles/TTCT1Subway"
+  },
+  "notes": [
+    "Consist is the measured CS1 one, not a guess. `TTC T1 Subway Train_Data`.VehicleInfo.m_trailers holds 5 entries, each [name, 100, 0]: Trailer0, Trailer1, Trailer0, Trailer1, Trailer0. With the lead car that is 6 cars. Direction comes from the meshes: Object001 (the lead) and Object001TTCT1SubwayTrain_52cee9a7 are the same vertex set under identity, while Object001TTCT1SubwayTrain is exactly that shell rotated 180 deg about Y -- so Trailer0 is the reversed car and Trailer1 is the default one. That alternation is what the five entries above encode, using m_Direction instead of shipping a second mirrored prefab.",
+    "m_MaxSpeed 72 / m_Acceleration 1 / m_Braking 2 are the CS1 numbers, converted the way VehicleInitializeSystem.cs:352-370 requires: CS1 m_maxSpeed 20.0 is metres per second, CS2 m_MaxSpeed is km/h, so 20.0 * 3.6 = 72; acceleration and braking pass through unchanged (1.0, 2.0). All three main objects in the dump carry exactly m_maxSpeed 20.0, m_acceleration 1.0, m_braking 2.0.",
+    "m_Turning (90, 10) is the vanilla subway value, taken from SubwayEngine01 and MetroRusichx5. CS1 stores m_turning 0.2, which is a curvature factor with no direct CS2 equivalent, so inventing a conversion would be worse than using the shipped subway figure.",
+    "m_BogieOffset {0,0} deliberately lets the engine derive the offsets from the TrainBogie bones: VehicleInitializeSystem.cs:216-224 reads the two TrainBogie bone positions into a bounds and writes m_BogieOffsets = (max.z, -min.z) - prefab.m_BogieOffset. The bones sit at the measured axle-pair midpoints z +8.9658 / -8.6795 m, so the live field will read {8.9658, 8.6795} - the measured geometry, not a copy of another vehicle.",
+    "m_AttachOffset {0,0} is CS1's own lead-car value: `TTC T1 Subway Train_Data`.VehicleInfo has m_attachOffsetFront 0.0 and m_attachOffsetBack 0.0. CS2 subtracts m_AttachOffset from the geometry bounds, so 0 leaves the coupling at the real end faces. This is the one field whose in-game look (the gap between cars) is still unverified -- see docs/optimize/t1.md.",
+    "PublicTransport.m_PassengerCapacity 66 is CS1's MetroTrainAI m_passengerCapacity, which every main object in the dump carries. CS2's vanilla SubwayEngine01 ships 120 and SubwayCar01 150, so this asset is deliberately less roomy than vanilla; that is a balance decision taken from the source, and the one number in this file the parent may want to overrule.",
+    "No m_Carriages entry names a third-party prefab: both the engine and the car ship in this port.",
+    "m_AddReversedEndCarriage is false because the six cars already put a cab at each end: the lead prefab is car 1 and the five carriage entries are cars 2-6, so a reversed copy of the front would be a seventh car appended past the tail cab. The engine appends that copy only when the flag is true (MultipleUnitTrainFrontPrefab.cs:52-56). The five carriage directions alternate precisely because CS1's Trailer0 is the ry180 shell."
+  ]
+}

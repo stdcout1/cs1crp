@@ -1,0 +1,12 @@
+{
+  "sharedAssets": {
+    "GOMP36PH_LOD1_BaseColor.png": "GOMP36PH_BaseColor.png",
+    "GOMP36PH_LOD1_ControlMask.png": "GOMP36PH_ControlMask.png",
+    "GOMP36PH_LOD1_MaskMap.png": "GOMP36PH_MaskMap.png",
+    "GOMP36PH_LOD1_Normal.png": "GOMP36PH_Normal.png",
+    "GOMP36PH_LOD2_BaseColor.png": "GOMP36PH_BaseColor.png",
+    "GOMP36PH_LOD2_ControlMask.png": "GOMP36PH_ControlMask.png",
+    "GOMP36PH_LOD2_MaskMap.png": "GOMP36PH_MaskMap.png",
+    "GOMP36PH_LOD2_Normal.png": "GOMP36PH_Normal.png"
+  }
+}

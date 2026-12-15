@@ -1,0 +1,62 @@
+{
+  "kind": "on-disk GO family, static unlit surrogate; not a desired golden",
+  "states": {
+    "GOMP36PH/lod0": {
+      "result": "captured",
+      "receipt": "GOMP36PH/lod0/receipt.json"
+    },
+    "GOMP36PH/lod1": {
+      "result": "captured",
+      "receipt": "GOMP36PH/lod1/receipt.json"
+    },
+    "GOMP36PH/lod2": {
+      "result": "captured",
+      "receipt": "GOMP36PH/lod2/receipt.json"
+    },
+    "GOMP36PHCoach/lod0": {
+      "result": "captured",
+      "receipt": "GOMP36PHCoach/lod0/receipt.json"
+    },
+    "GOMP36PHCoach/lod1": {
+      "result": "captured",
+      "receipt": "GOMP36PHCoach/lod1/receipt.json"
+    },
+    "GOMP36PHCab/lod0": {
+      "result": "captured",
+      "receipt": "GOMP36PHCab/lod0/receipt.json"
+    },
+    "GOMP36PHCab/lod1": {
+      "result": "captured",
+      "receipt": "GOMP36PHCab/lod1/receipt.json"
+    },
+    "GOMP36PHBikeCoach/lod0": {
+      "result": "captured",
+      "receipt": "GOMP36PHBikeCoach/lod0/receipt.json"
+    },
+    "GOMP36PHBikeCoach/lod1": {
+      "result": "captured",
+      "receipt": "GOMP36PHBikeCoach/lod1/receipt.json"
+    }
+  },
+  "first_undeclared": {
+    "GOMP36PH/lod3": {
+      "error": "LOD3 not declared: 2 secondary LOD(s)",
+      "output_created": false
+    },
+    "GOMP36PHCoach/lod2": {
+      "error": "LOD2 not declared: 1 secondary LOD(s)",
+      "output_created": false
+    },
+    "GOMP36PHCab/lod2": {
+      "error": "LOD2 not declared: 1 secondary LOD(s)",
+      "output_created": false
+    },
+    "GOMP36PHBikeCoach/lod2": {
+      "error": "LOD2 not declared: 1 secondary LOD(s)",
+      "output_created": false
+    }
+  },
+  "errors": [],
+  "seconds": 2.6223,
+  "returncode": 0
+}

@@ -1,0 +1,100 @@
+{
+  "inputs": {
+    "vehicle": {
+      "path": "GOMP36PHBikeCoach/GOMP36PHBikeCoach_0715078427fdee7a43f4b1bb54c640b4.Prefab",
+      "cid": "512057a09b336e95dff8e0acd0a3b482",
+      "cid_sha256": "5622b3bf332e2b54aa4347fc6eb06acf33d0056e24d5781f92b2024f7ded8e1a",
+      "bytes": 7993,
+      "sha256": "0d91a37d597b10d17fdaac44b770e2e0217725ae1497df9fd020440b099424b2"
+    },
+    "render_lod0": {
+      "path": "GOMP36PHBikeCoach/GOMP36PHBikeCoach Mesh_a3b2ad27cb87f8b5f1f785cfd51a0d9d.Prefab",
+      "cid": "c2780df3eb0e7b755071cc1c27fed1ef",
+      "cid_sha256": "89dd773d4ca4b05b9704c5ae5d8fb1859ff81bcb21ed1932bc61d745d242db16",
+      "bytes": 12900,
+      "sha256": "183ed7b93e1587b6543a2a050a8bac64e4bc8244628803686e7e678a5c5773a0"
+    },
+    "geometry": {
+      "path": "GOMP36PHBikeCoach_64ea8728ea95bbaf003dd2a725942455.Geometry",
+      "cid": "720fcffcd0d82ed60acb57ebde5a5133",
+      "cid_sha256": "c4fc39867049acbe07202bad5c67adc6f633e5a0a9eaefb8f3c7ea19d7336644",
+      "bytes": 17078,
+      "sha256": "b9820c37b156fb71c2ad7fdb19e3b36ca61d2c3a605d69c6e1d5d524ac444fdb"
+    },
+    "surface": {
+      "path": "GOMP36PHBikeCoach_82061823ce9defba73d8597904f4ed08.Surface",
+      "cid": "9dbab3579724b0cb503ad1348632fb75",
+      "cid_sha256": "00eec2dde793152dd0afc09c440017cdc33ad3163cf401958828903ff62ddef9",
+      "bytes": 171,
+      "sha256": "c32afcb6dc4db6d1fcde4865261a76e56b44abef1b92847a8446eb97fb51caa4"
+    },
+    "base_color": {
+      "path": "GOMP36PHBikeCoach_BaseColor_63f9c5c9dbb8cd541741a16dce1c50b1.Texture",
+      "cid": "5610944fc77a74b50cc7e130647f4854",
+      "cid_sha256": "3ef1e30c8940c6cfd9130004c33b6c62751a8d906d4e5ad3e1de61d67083abc9",
+      "bytes": 1398146,
+      "sha256": "54cb201697c19f85f14da7cd123fa32b9b52c7b2bea36b56d98513562d83c7e3"
+    }
+  },
+  "surface_slots": {
+    "_BaseColorMap": "5610944fc77a74b50cc7e130647f4854",
+    "_ControlMask": "55da9614e41dfea41e61d1a649b57917",
+    "_MaskMap": "01c57dbd482d12048d0ab61debb6dec8",
+    "_NormalMap": "5b486d89e0167a5fcc81635dd2653068"
+  },
+  "base_color": {
+    "width": 1024,
+    "height": 1024,
+    "mips": 11,
+    "format": 108,
+    "alpha_min": 254,
+    "mip0_offset": 18,
+    "mip0_bytes": 1048576,
+    "sha256_rgb": "a090be6c6631886eed16fce2b23a3c9516cebe95f9fa2dc2d2598d7208d44f3b"
+  },
+  "vertices": 1754,
+  "triangles": 1226,
+  "uv_slot": 4,
+  "declared_render_cids": [
+    "c2780df3eb0e7b755071cc1c27fed1ef",
+    "ffe80f6527b7ab3e301a4f98d1e7917d"
+  ],
+  "state": {
+    "stage": "deployed-basecolor-cpu-v1",
+    "asset": "GOMP36PHBikeCoach",
+    "vehicle": "512057a09b336e95dff8e0acd0a3b482",
+    "lod": 0,
+    "pose": "static-bind",
+    "size": [
+      1200,
+      288
+    ]
+  },
+  "root": "C:\\Users\\dev01\\projects\\cs1crp-as62-imported-render\\experiments\\deployed-visual\\local\\family.awc1nw\\gomp36ph_bikecoach",
+  "meshoptimizer": "C:\\Program Files\\Blender Foundation\\Blender 5.3\\blender.shared\\meshoptimizer.dll",
+  "meshoptimizer_sha256": "25539f89943c7a86f76f4e220a563988cff44cf25400f4186f58e7704e0f6ff9",
+  "load_seconds": 0.0203,
+  "views": {
+    "right": {
+      "png": "right.png",
+      "sha256_rgb": "a637bd2f415df83cfa0e045625abf59745ba1a833ff8bc6ebd5a55d3e9d76e79",
+      "sha256_png": "d475155cdb346a67698f73dbcebce23a9d4c0d89c638063ebcbab30a6cb39a64",
+      "covered_pixels": 217166,
+      "seconds": 0.1746
+    },
+    "left": {
+      "png": "left.png",
+      "sha256_rgb": "0419ece25fafed965f1b1c31e1e387ca006f21f51bb3ce0ba8d32e26bdef22f6",
+      "sha256_png": "a9af4782e0e61b339754c2a91681ea4873f250a2a36dff972db48f27f774967a",
+      "covered_pixels": 217166,
+      "seconds": 0.1569
+    }
+  },
+  "versions": {
+    "python": "3.11.9",
+    "numpy": "2.4.6",
+    "pillow": "10.1.0",
+    "zstandard": "0.26.0"
+  },
+  "seconds": 0.3535
+}

@@ -1,0 +1,8 @@
+{
+  "sharedAssets": {
+    "TTCNovaLFS_LOD1_BaseColor.png": "TTCNovaLFS_BaseColor.png",
+    "TTCNovaLFS_LOD1_Normal.png": "TTCNovaLFS_Normal.png",
+    "TTCNovaLFS_LOD1_MaskMap.png": "TTCNovaLFS_MaskMap.png",
+    "TTCNovaLFS_LOD1_ControlMask.png": "TTCNovaLFS_ControlMask.png"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "asset": "GOEnviro500",
+  "preset": "ExistingPrefab",
+  "template": "Bus03",
+  "prefabType": "CarPrefab",
+  "fields": {
+    "m_MaxSpeed": 72,
+    "m_Acceleration": 1,
+    "m_Braking": 2,
+    "m_EnergyType": "Fuel",
+    "PublicTransport.m_TransportType": "Bus",
+    "PublicTransport.m_PassengerCapacity": 110,
+    "PublicTransport.m_Purposes": "TransportLine",
+    "m_SizeClass": "Large"
+  },
+  "boneRoles": {
+    "GOEnviro500_RootBone": "None",
+    "GOEnviro500_TyreFrontL": "SteeringTire",
+    "GOEnviro500_TyreFrontR": "SteeringTire",
+    "GOEnviro500_TyreMidL": "RollingTire",
+    "GOEnviro500_TyreMidR": "RollingTire",
+    "GOEnviro500_TyreRearL": "RollingTire",
+    "GOEnviro500_TyreRearR": "RollingTire"
+  },
+  "source": {
+    "workshop": "255710/731693029 (GO_Enviro_update, folder 'mci d4 go')",
+    "mesh": "Box003_Instance_0_Instance",
+    "measured": {
+      "size_m": [
+        2.9224,
+        5.0714,
+        14.1218
+      ],
+      "wheelbase_m": 8.2492,
+      "maxSpeed_ms": 20.0,
+      "acceleration_ms2": 1.0,
+      "braking_ms2": 2.0,
+      "passengerCapacity": 110,
+      "height_m": 5.0714
+    }
+  },
+  "notes": {
+    "speed": "CS1 stores 20.0 m/s; CS2 CarBasePrefab.m_MaxSpeed is km/h, so 20.0 * 3.6 = 72. This DIVERGES from the vanilla Bus03 clone value (150 km/h) on purpose: the CS1 manifest is the authority for a ported asset and an Enviro 500 does not do 150. Acceleration and braking are m/s^2 in both games and transfer unchanged.",
+    "capacity": "110 seats/bodies from the CS1 VehicleInfoGen, not the vanilla bus value.",
+    "purposes": "Bus03 ships with Evacuation in PublicTransport.m_Purposes; that is wrong for a transit vehicle, so m_Purposes is explicitly TransportLine rather than left inherited. See the mci-d4-go entry in OPTIMIZE.md.",
+    "height": "5.0714 m is the real double-decker height and is kept 1:1. The brief warned against scaling this asset to single-deck proportions; the folder's own Y extent (5.071) matches the CS1 manifest to 4 decimal places.",
+    "boneRoles": "Front axle is SteeringTire because ObjectInterpolateSystem.CalculateSteeringRadius reads the bone's own x, and the front track (-1.2307/+1.2373) is 4.4 cm narrower than the rear (-1.2747/+1.2814). The two rear axles are RollingTire: VehicleInitializeSystem.cs:99-140 averages exactly those three types into m_PivotOffset.",
+    "carriages": "None. A CarPrefab has no VehicleCarriageElement buffer; carriages belong to the train prefabs only."
+  }
+}

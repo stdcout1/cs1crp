@@ -1,0 +1,48 @@
+{
+  "asset": "TTCT1SubwayCar",
+  "preset": "ExistingPrefab",
+  "template": "SubwayCar01",
+  "prefabType": "MultipleUnitTrainCarPrefab",
+  "fields": {
+    "m_TrackType": "Subway",
+    "m_EnergyType": "Electricity",
+    "m_MaxSpeed": 72,
+    "m_Acceleration": 1,
+    "m_Braking": 2,
+    "m_Turning": {
+      "x": 90,
+      "y": 10
+    },
+    "m_BogieOffset": {
+      "x": 0,
+      "y": 0
+    },
+    "m_AttachOffset": {
+      "x": 0.075,
+      "y": 0.075
+    },
+    "PublicTransport.m_TransportType": "Subway",
+    "PublicTransport.m_PassengerCapacity": 66,
+    "PublicTransport.m_MaintenanceRange": 850,
+    "PublicTransport.m_Purposes": "TransportLine"
+  },
+  "boneRoles": {
+    "TTCT1SubwayCar_RootBone": "None",
+    "TTCT1SubwayCar_BogieFront": "TrainBogie",
+    "TTCT1SubwayCar_BogieRear": "TrainBogie"
+  },
+  "source": {
+    "package": "TTCT1SubwayTrain (CS1 workshop 1099852581), dumped at out/recon/TTCT1SubwayTrain",
+    "mesh": "Object001.obj -- the same shell as the lead car, which is what CS1 uses for Trailer1",
+    "lod1Mesh": "6c2d39f17f18fb901089d9eb5785ead1.obj",
+    "assetFolder": "ProjectFiles/TTCT1SubwayCar"
+  },
+  "notes": [
+    "Sibling of TTCT1Subway, approved by the parent. Load the CAR before the engine: the engine's m_Carriages names this prefab by name, so an import in the other order leaves a carriage entry pointing at nothing.",
+    "One prefab serves both trailer bodies. The package ships two trailer objects but only two unique shells, and Object001TTCT1SubwayTrain is exactly Object001 rotated 180 deg about Y. So the difference between CS1's Trailer0 and Trailer1 is orientation, which CS2 expresses as VehicleCarriageDirection instead of a second mirrored prefab: the engine's carriage list alternates Reversed/Default to reproduce CS1's T0,T1,T0,T1,T0 order.",
+    "m_AttachOffset 0.075 is derived, not copied. CS1 stores a per-end pair: a trailer has m_attachOffsetFront 0.15 / m_attachOffsetBack 0.0, so one CS1 joint is recessed 0.15 + 0.0 = 0.15 m. CS2 has a single symmetric float2 and VehicleInitializeSystem.cs:369 applies it to both ends (m_AttachOffsets = (bounds.max.z, -bounds.min.z) - m_AttachOffset), so a symmetric a recesses a joint by 2a. Reproducing CS1's 0.15 m joint therefore needs a = 0.075. The vanilla SubwayCar01 uses 0.09424937, which is the other defensible value; this is the one number in this file most worth checking against a live screenshot of the coupling gap.",
+    "m_MaxSpeed 72 / m_Acceleration 1 / m_Braking 2: CS1 m_maxSpeed 20.0 is m/s, so 20 * 3.6 = 72 km/h; acceleration and braking pass through (1.0, 2.0). VehicleInitializeSystem.cs:352-370 does the /3.6 on the CS2 side.",
+    "m_Turning (90, 10) and m_BogieOffset {0,0} match the vanilla subway car and MetroRusichx5. The zero bogie offset makes the engine derive the coupling-to-bogie distances from the TrainBogie bones at z +8.9658 / -8.6795 m, which are the measured axle-pair midpoints.",
+    "PublicTransport.m_PassengerCapacity 66 is CS1's MetroTrainAI value, carried by both trailer objects and the lead car in the dump. Vanilla SubwayCar01 ships 150, so this asset is deliberately less roomy; that is a balance call from the source and the parent may overrule it."
+  ]
+}

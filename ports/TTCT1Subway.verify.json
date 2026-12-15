@@ -1,0 +1,281 @@
+{
+ "subject": "TTCT1Subway",
+ "ok": true,
+ "errors": 0,
+ "warnings": 0,
+ "findings": [],
+ "facts": {
+  "assetPrefab": "TTCT1Subway_b02bb6758645eec4b8e5c6a5ae583d9c.Prefab",
+  "prefabType": "Game.Prefabs.MultipleUnitTrainFrontPrefab",
+  "fields": {
+   "m_TrackType": 4,
+   "m_EnergyType": 2,
+   "m_MaxSpeed": 72.0,
+   "m_Acceleration": 1.0,
+   "m_Braking": 2.0,
+   "m_Turning": [
+    90.0,
+    10.0
+   ],
+   "m_BogieOffset": [
+    0.0,
+    0.0
+   ],
+   "m_AttachOffset": [
+    0.0,
+    0.0
+   ],
+   "m_MinMultipleUnitCount": 1.0,
+   "m_MaxMultipleUnitCount": 1.0,
+   "m_AddReversedEndCarriage": false,
+   "PublicTransport.m_TransportType": 8,
+   "PublicTransport.m_PassengerCapacity": 66.0,
+   "PublicTransport.m_MaintenanceRange": 850.0,
+   "PublicTransport.m_Purposes": 1
+  },
+  "consistency": {
+   "m_TrackType": 4.0,
+   "m_TransportType": 8,
+   "components": [
+    "ActivityLocation",
+    "MultipleUnitTrainCarriageInfo",
+    "MultipleUnitTrainFrontPrefab",
+    "ObjectMeshInfo",
+    "PublicTransport",
+    "UIObject",
+    "VehicleSideEffects"
+   ]
+  },
+  "bones": {
+   "LOD0": {
+    "TTCT1Subway_RootBone": 0,
+    "TTCT1Subway_BogieFront": 15,
+    "TTCT1Subway_BogieRear": 15
+   },
+   "LOD1": {
+    "TTCT1Subway_RootBone": 0,
+    "TTCT1Subway_BogieFront": 15,
+    "TTCT1Subway_BogieRear": 15
+   }
+  },
+  "lodEntries": 1,
+  "geometry": {
+   "LOD0": {
+    "fbxTris": 2653,
+    "fbxVerts": 3834,
+    "m_IndexCount": 7959.0,
+    "m_VertexCount": 3916.0,
+    "bounds": {
+     "prefab": [
+      -1.41450083,
+      -7.15255737e-07,
+      -10.6243315,
+      1.41450083,
+      3.28612447,
+      10.6243315
+     ],
+     "fbx_m": [
+      -1.4145008850097656,
+      -6.952485273359343e-07,
+      -10.6243310546875,
+      1.4145008850097656,
+      3.286124572753906,
+      10.6243310546875
+     ]
+    }
+   },
+   "LOD1": {
+    "fbxTris": 1379,
+    "fbxVerts": 2183,
+    "m_IndexCount": 4137.0,
+    "m_VertexCount": 2253.0,
+    "bounds": {
+     "prefab": [
+      -1.41450083,
+      -7.15255737e-07,
+      -10.6243315,
+      1.41450083,
+      3.28612447,
+      10.62433
+     ],
+     "fbx_m": [
+      -1.4145008850097656,
+      -6.952485273359343e-07,
+      -10.6243310546875,
+      1.4145008850097656,
+      3.286124572753906,
+      10.6243310546875
+     ]
+    }
+   }
+  },
+  "boundMesh": "TTCT1Subway Mesh_4070a3bbee576f2e2d6af9e9334b2794.Prefab",
+  "carriages": {
+   "declaredLength": 5,
+   "entries": 5,
+   "stateDeclared": 5
+  },
+  "memberStats": {
+   "TTCT1SubwayCar": {
+    "m_MaxSpeed": 72.0,
+    "m_EnergyType": 2.0,
+    "m_Acceleration": 1.0,
+    "m_Braking": 2.0
+   }
+  },
+  "carriageEntries": [
+   {
+    "index": 0,
+    "prefab": "TTCT1SubwayCar",
+    "cid": "4ab2e3fec7bb2ea1daa9d4ca6ea6f072",
+    "min": 1,
+    "max": 1,
+    "direction": 1
+   },
+   {
+    "index": 1,
+    "prefab": "TTCT1SubwayCar",
+    "cid": "4ab2e3fec7bb2ea1daa9d4ca6ea6f072",
+    "min": 1,
+    "max": 1,
+    "direction": 0
+   },
+   {
+    "index": 2,
+    "prefab": "TTCT1SubwayCar",
+    "cid": "4ab2e3fec7bb2ea1daa9d4ca6ea6f072",
+    "min": 1,
+    "max": 1,
+    "direction": 1
+   },
+   {
+    "index": 3,
+    "prefab": "TTCT1SubwayCar",
+    "cid": "4ab2e3fec7bb2ea1daa9d4ca6ea6f072",
+    "min": 1,
+    "max": 1,
+    "direction": 0
+   },
+   {
+    "index": 4,
+    "prefab": "TTCT1SubwayCar",
+    "cid": "4ab2e3fec7bb2ea1daa9d4ca6ea6f072",
+    "min": 1,
+    "max": 1,
+    "direction": 1
+   }
+  ],
+  "live": {
+   "entity": 22679,
+   "derived": {
+    "TrainData.m_MaxSpeed": 20,
+    "TrainData.m_EnergyType": "Electricity",
+    "TrainData.m_Acceleration": 1,
+    "TrainData.m_Braking": 2,
+    "PublicTransportVehicleData": {
+     "m_TransportType": "Subway",
+     "m_PassengerCapacity": 66,
+     "m_PurposeMask": "TransportLine",
+     "m_MaintenanceRange": 850000
+    },
+    "transportType": "Subway",
+    "purposeMask": "TransportLine"
+   },
+   "ecsCount": 5,
+   "ecs": [
+    {
+     "m_Prefab": {
+      "Index": 22733,
+      "Version": 1
+     },
+     "m_Count": {
+      "x": 1,
+      "y": 1
+     },
+     "m_Direction": "Reversed"
+    },
+    {
+     "m_Prefab": {
+      "Index": 22733,
+      "Version": 1
+     },
+     "m_Count": {
+      "x": 1,
+      "y": 1
+     },
+     "m_Direction": "Default"
+    },
+    {
+     "m_Prefab": {
+      "Index": 22733,
+      "Version": 1
+     },
+     "m_Count": {
+      "x": 1,
+      "y": 1
+     },
+     "m_Direction": "Reversed"
+    },
+    {
+     "m_Prefab": {
+      "Index": 22733,
+      "Version": 1
+     },
+     "m_Count": {
+      "x": 1,
+      "y": 1
+     },
+     "m_Direction": "Default"
+    },
+    {
+     "m_Prefab": {
+      "Index": 22733,
+      "Version": 1
+     },
+     "m_Count": {
+      "x": 1,
+      "y": 1
+     },
+     "m_Direction": "Reversed"
+    }
+   ],
+   "ecsTargets": [
+    {
+     "index": 0,
+     "declared": "TTCT1SubwayCar",
+     "declaredEntity": 22733,
+     "bufferEntity": 22733
+    },
+    {
+     "index": 1,
+     "declared": "TTCT1SubwayCar",
+     "declaredEntity": 22733,
+     "bufferEntity": 22733
+    },
+    {
+     "index": 2,
+     "declared": "TTCT1SubwayCar",
+     "declaredEntity": 22733,
+     "bufferEntity": 22733
+    },
+    {
+     "index": 3,
+     "declared": "TTCT1SubwayCar",
+     "declaredEntity": 22733,
+     "bufferEntity": 22733
+    },
+    {
+     "index": 4,
+     "declared": "TTCT1SubwayCar",
+     "declaredEntity": 22733,
+     "bufferEntity": 22733
+    }
+   ],
+   "fileCount": 5,
+   "trainEngineCount": {
+    "x": 1,
+    "y": 1
+   }
+  }
+ }
+}
